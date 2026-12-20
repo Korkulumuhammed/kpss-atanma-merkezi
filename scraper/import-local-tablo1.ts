@@ -1,9 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {
-  extractPdfLinesFromBuffer,
-  parseOsymTablo1PdfLines,
-} from '../src/engine/tableParser';
+import { parseOsymTablo1PdfBuffer } from '../src/engine/tableParser';
 import type { MerkeziAtamaVerisi } from '../src/types/kpss';
 
 const OUTPUT_PATH = path.resolve(process.cwd(), 'public', 'data', 'kpss-2026-2-ornek.json');
@@ -24,8 +21,7 @@ async function main() {
   const data = await fs.readFile(resolved);
   console.log(`[Tablo-1 Aktarım] Okunuyor: ${resolved} (${data.length} bayt)...`);
 
-  const lines = await extractPdfLinesFromBuffer(data, { isNode: true });
-  const { kadrolar, uyarilar } = parseOsymTablo1PdfLines(lines);
+  const { kadrolar, uyarilar } = await parseOsymTablo1PdfBuffer(data, { isNode: true });
 
   if (kadrolar.length === 0) {
     console.error('[Tablo-1 Aktarım] Kadro bulunamadı!', uyarilar);
@@ -34,21 +30,22 @@ async function main() {
   }
 
   const toplamKontenjan = kadrolar.reduce((acc, k) => acc + k.kontenjan, 0);
-  const kod2001 = kadrolar.filter((k) => k.nitelikKodlari.includes('2001')).length;
+  const kod2001 = kadrolar.filter((k) => k.nitelikKodlari.includes('2001'));
+  const kod2001Kont = kod2001.reduce((acc, k) => acc + k.kontenjan, 0);
   const kod6506 = kadrolar.filter((k) => k.nitelikKodlari.includes('6506')).length;
 
   const veri: MerkeziAtamaVerisi = {
     donem: 'KPSS-2026/2 (Resmi ÖSYM Tablo-1)',
     sonBasvuruTarihi: '2026-12-24T23:59:00+03:00',
     ornekVeri: false,
-    aciklama: `ÖSYM resmi KPSS-2026/2 Ortaöğretim Tablo-1 PDF dosyasından aktarıldı (${kadrolar.length} kadro satırı, toplam ${toplamKontenjan} kontenjan). Kaynak: ${OFFICIAL_GUIDE_URL}`,
+    aciklama: `ÖSYM resmi KPSS-2026/2 Ortaöğretim Tablo-1 PDF dosyasından eksiksiz aktarıldı (${kadrolar.length} kadro satırı, toplam ${toplamKontenjan} kontenjan). Kaynak: ${OFFICIAL_GUIDE_URL}`,
     kadrolar,
   };
 
   await fs.writeFile(OUTPUT_PATH, JSON.stringify(veri, null, 2), 'utf-8');
   console.log(`✓ ${kadrolar.length} kadro (${toplamKontenjan} kontenjan) kaydedildi -> ${OUTPUT_PATH}`);
-  console.log(`  • 2001 (Genel Lise) içeren kadro satırı: ${kod2001}`);
-  console.log(`  • 6506 (B Ehliyet) içeren kadro satırı: ${kod6506}`);
+  console.log(`  • 2001 (Genel Lise): ${kod2001.length} kadro satırı (${kod2001Kont} kontenjan)`);
+  console.log(`  • 6506 (B Ehliyet): ${kod6506} kadro satırı`);
   if (uyarilar.length > 0) {
     console.warn('  Uyarılar:', uyarilar);
   }

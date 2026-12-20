@@ -1,190 +1,2747 @@
 {
-  "donem": "KPSS-2026/2",
+  "donem": "KPSS-2026/2 (Resmi ÖSYM Tablo-1)",
   "sonBasvuruTarihi": "2026-12-24T23:59:00+03:00",
-  "ornekVeri": true,
-  "aciklama": "Hızlı başlangıç ve strateji simülasyonu için KPSS-2026/2 Ortaöğretim (Tablo-1) yapısında hazırlanmış örnek kadro setidir. ÖSYM'nin resmi KPSS-2026/2 Tablo-1 (.xlsx / .csv) dosyasını aşağıdan sürükleyip bırakarak gerçek tüm kadroları anında yükleyebilirsiniz.",
+  "ornekVeri": false,
+  "aciklama": "ÖSYM resmi KPSS-2026/2 Ortaöğretim Tablo-1 PDF dosyasından eksiksiz aktarıldı (184 kadro satırı, toplam 568 kontenjan). Kaynak: https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
   "kadrolar": [
     {
-      "kadroKodu": "390110001",
-      "kurum": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ (DHMİ)",
-      "unvan": "DESTEK PERSONELİ (HİZMETLİ)",
+      "kadroKodu": "102010101",
+      "kurum": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "AFYONKARAHİSAR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 20,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010108",
+      "kurum": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AFYONKARAHİSAR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2071"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010115",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
       "il": "AĞRI",
-      "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 4,
-      "nitelikKodlari": ["2001", "7225", "7248"],
-      "gecmisTabanPuan": 83.4,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "Vardiyalı havalimanı hizmeti. KİT maaş avantajı nedeniyle rekabet yüksektir; ancak doğu ili + vardiya kombinasyonu 81,90 için değerlendirilebilir."
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110014",
-      "kurum": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ)",
-      "unvan": "HİZMETLİ",
-      "il": "HAKKARİ",
-      "ilce": "YÜKSEKOVA",
-      "teskilat": "TAŞRA",
-      "kontenjan": 3,
-      "nitelikKodlari": ["2001", "7247", "7248"],
-      "gecmisTabanPuan": 81.2,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "Tehlikeli/çok tehlikeli iş yeri ve vardiya şartı (7247 + 7248) nedeniyle başvuru yoğunluğu görece düşüktür. 81,90 için gerçekçi fırsat."
-    },
-    {
-      "kadroKodu": "390110028",
-      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ (TMO)",
+      "kadroKodu": "102010122",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
       "unvan": "DESTEK PERSONELİ",
-      "il": "KARS",
-      "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 5,
-      "nitelikKodlari": ["2001", "6262", "7248"],
-      "gecmisTabanPuan": 80.8,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "Yüksek kontenjan (5) + temizlik/destek + vardiya şartı sayesinde 81,90 P94 için güçlü atanma olasılığı."
+      "il": "AĞRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 9,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110042",
-      "kurum": "MİLLİ EĞİTİM BAKANLIĞI",
-      "unvan": "HİZMETLİ",
-      "il": "ŞIRNAK",
-      "ilce": "SİLOPİ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 8,
-      "nitelikKodlari": ["2001", "6262"],
-      "gecmisTabanPuan": 80.4,
-      "kadroTipi": "657 4/A Kadrolu",
-      "ozelNot": "8 kişilik kontenjan ve 6262 temizlik şartı ile 81,90 puanın geçmiş dönem tabanının üzerinde kaldığı kritik kadro."
+      "kadroKodu": "102010129",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AĞRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2011"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110055",
-      "kurum": "ÇAY İŞLETMELERİ GENEL MÜDÜRLÜĞÜ (ÇAYKUR)",
-      "unvan": "DESTEK PERSONELİ",
-      "il": "RİZE",
-      "ilce": "ARDEŞEN",
-      "teskilat": "TAŞRA",
-      "kontenjan": 3,
-      "nitelikKodlari": ["2001", "6262", "7300"],
-      "gecmisTabanPuan": 82.1,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "81,90 ile sınırda — üst sıralarda sürpriz tercihi olarak yazılabilir."
+      "kadroKodu": "102010136",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AĞRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110067",
-      "kurum": "TARIM VE ORMAN BAKANLIĞI",
-      "unvan": "HİZMETLİ",
-      "il": "ARDAHAN",
-      "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 4,
-      "nitelikKodlari": ["2001", "7225"],
-      "gecmisTabanPuan": 81.6,
-      "kadroTipi": "657 4/A Kadrolu",
-      "ozelNot": "Düz 2001 kadrolu hizmetli; Ardahan lokasyonu nedeniyle taban puan nispeten daha ulaşılabilir."
+      "kadroKodu": "102010143",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AĞRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2071"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110079",
-      "kurum": "ADALET BAKANLIĞI / ÜNİVERSİTE REKTÖRLÜĞÜ",
-      "unvan": "MEMUR",
+      "kadroKodu": "102010150",
+      "kurum": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AĞRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010157",
+      "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
       "il": "ANKARA",
       "ilce": "ÇANKAYA",
       "teskilat": "MERKEZ",
-      "kontenjan": 2,
-      "nitelikKodlari": ["2001", "7225"],
-      "gecmisTabanPuan": 89.6,
-      "kadroTipi": "657 4/A Kadrolu",
-      "ozelNot": "Büyükşehir düz memurlukta geçmiş taban 89+ seviyesinde. 81,90 ile şansı çok düşük — sadece ilk 1-2 hayal tercihinde yer verilmeli."
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2011"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110088",
-      "kurum": "ELEKTRİK ÜRETİM A.Ş. GENEL MÜDÜRLÜĞÜ (EÜAŞ)",
-      "unvan": "ŞOFÖR",
-      "il": "ELAZIĞ",
-      "ilce": "KEBAN",
-      "teskilat": "TAŞRA",
-      "kontenjan": 4,
-      "nitelikKodlari": ["2001", "6506", "7248"],
-      "gecmisTabanPuan": 79.5,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "B sınıfı ehliyet (6506) şartı nedeniyle taban puan 79,5 bandına düşer. DİKKAT: 24 Aralık 2026 itibarıyla ehliyetiniz yoksa BAŞVURAMAZSINIZ; Şubat 2027 sonrası açılacak alımlarda büyük fırsat!"
+      "kadroKodu": "102010164",
+      "kurum": "ANKARA MÜZİK VE GÜZEL SANATLAR ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "ÇANKAYA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110094",
-      "kurum": "TCDD TAŞIMACILIK A.Ş. GENEL MÜDÜRLÜĞÜ",
-      "unvan": "ŞOFÖR",
-      "il": "SİVAS",
-      "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
+      "kadroKodu": "102010171",
+      "kurum": "ANKARA SOSYAL BİLİMLER ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "ALTINDAĞ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010178",
+      "kurum": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "ilce": "ÇUBUK",
+      "teskilat": "MERKEZ",
       "kontenjan": 3,
-      "nitelikKodlari": ["2001", "6506", "7225"],
-      "gecmisTabanPuan": 78.9,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "B ehliyet (6506) aldıktan sonraki merkezi atamalarda (KPSS-2027/1) 81,90 ile çok güçlü kazanma şansı sunan kadro tipi."
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110105",
-      "kurum": "GENÇLİK VE SPOR BAKANLIĞI",
-      "unvan": "DESTEK PERSONELİ (TEMİZLİK)",
-      "il": "VAN",
-      "ilce": "ERCİŞ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 6,
-      "nitelikKodlari": ["2001", "6262", "7248"],
-      "gecmisTabanPuan": 80.1,
-      "kadroTipi": "657 4/B Sözleşmeli",
-      "ozelNot": "6 kontenjan + vardiya + temizlik şartı; 81,90 P94 ile yüksek atanma şansı."
+      "kadroKodu": "102010185",
+      "kurum": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "ÇUBUK",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110118",
-      "kurum": "SAĞLIK BAKANLIĞI / ÜNİVERSİTE HASTANESİ",
-      "unvan": "HİZMETLİ",
-      "il": "MUŞ",
+      "kadroKodu": "102010192",
+      "kurum": "ATATÜRK ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ERZURUM",
       "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
-      "kontenjan": 5,
-      "nitelikKodlari": ["2001", "6262"],
-      "gecmisTabanPuan": 80.7,
-      "kadroTipi": "657 4/A Kadrolu",
-      "ozelNot": "Yüksek kontenjanlı taşra kadrosu, 81,90 için güvenli tercih bandında."
-    },
-    {
-      "kadroKodu": "390110129",
-      "kurum": "MALİYE / DEFTERDARLIK",
-      "unvan": "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ (VHKİ)",
-      "il": "KONYA",
-      "ilce": "MERKEZ",
-      "teskilat": "TAŞRA",
+      "teskilat": "MERKEZ",
       "kontenjan": 2,
-      "nitelikKodlari": ["2001", "6225"],
-      "gecmisTabanPuan": 85.2,
-      "kadroTipi": "657 4/A Kadrolu",
-      "ozelNot": "6225 Bilgisayar İşletmeni Sertifikası gerektirir. Profilinizde 6225 yoksa başvurulamaz."
+      "nitelikKodlari": [
+        "1101",
+        "2043",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110140",
-      "kurum": "ETİ MADEN İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "kadroKodu": "102010199",
+      "kurum": "ATATÜRK ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ERZURUM",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 5,
+      "nitelikKodlari": [
+        "1103",
+        "2043",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010206",
+      "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "AYDIN",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 38,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010213",
+      "kurum": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "AYDIN",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010220",
+      "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
       "unvan": "TEKNİSYEN",
       "il": "BALIKESİR",
-      "ilce": "BANDIRMA",
-      "teskilat": "TAŞRA",
-      "kontenjan": 4,
-      "nitelikKodlari": ["2023", "7247"],
-      "gecmisTabanPuan": 77.5,
-      "kadroTipi": "KİT (399 Sözleşmeli)",
-      "ozelNot": "2023 Elektrik-Elektronik Meslek Lisesi şartı var — 2001 Açık Lise mezunlarına kapalı."
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2011",
+        "7248",
+        "7300"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     },
     {
-      "kadroKodu": "390110152",
-      "kurum": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+      "kadroKodu": "102010227",
+      "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "BALIKESİR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2023",
+        "7248",
+        "7300"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010234",
+      "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "BALIKESİR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2061",
+        "7248",
+        "7300"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010241",
+      "kurum": "BİLECİK ŞEYH EDEBALİ ÜNİVERSİTESİ",
       "unvan": "DESTEK PERSONELİ",
-      "il": "BİTLİS",
-      "ilce": "TATVAN",
+      "il": "BİLECİK",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 6,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010248",
+      "kurum": "BİNGÖL ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "BİNGÖL",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "7248",
+        "7257"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010255",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "AMASYA",
+      "ilce": "MERKEZ",
       "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010262",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 9,
+      "nitelikKodlari": [
+        "2001",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010269",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "BALIKESİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010276",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "BOLU",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010283",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "BURSA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010290",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "SAMSUN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010297",
+      "kurum": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "YALOVA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7257",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010304",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010311",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "BALIKESİR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010318",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "EDİRNE",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010325",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ELAZIĞ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010332",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "GAZİANTEP",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010339",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "HATAY",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010346",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "İSTANBUL",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010353",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "İZMİR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010360",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KIRIKKALE",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010367",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KÜTAHYA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010374",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "MALATYA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010381",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "MERSİN",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010388",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "SİVAS",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010395",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "YOZGAT",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010402",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ZONGULDAK",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010409",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "BATMAN",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010416",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "ÇANKIRI",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010423",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "DENİZLİ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010430",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "EDİRNE",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 5,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010437",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "ELAZIĞ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010444",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "ESKİŞEHİR",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010451",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "HATAY",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010458",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KARS",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010465",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KAYSERİ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010472",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KIRIKKALE",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010479",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KIRKLARELİ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010486",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KOCAELİ",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 5,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010493",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "KONYA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010500",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "MERSİN",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010507",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "NİĞDE",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010514",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "SAKARYA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010521",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "SİVAS",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010528",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "UŞAK",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010535",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "YOZGAT",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010542",
+      "kurum": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VAGON TEKNİSYENİ",
+      "il": "ZONGULDAK",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2086",
+        "7300",
+        "7368"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010549",
+      "kurum": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2063",
+        "7322"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010556",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ADANA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010563",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ADIYAMAN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2009",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010570",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "AKSARAY",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2009",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010577",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010584",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANTALYA",
+      "ilce": "ALANYA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010591",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANTALYA",
+      "ilce": "FİNİKE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010598",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANTALYA",
+      "ilce": "MANAVGAT",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010605",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ARDAHAN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6251",
+        "6297",
+        "7347",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010612",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "DENİZLİ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010619",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "DİYARBAKIR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010626",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "GAZİANTEP",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010633",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "GÜMÜŞHANE",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010640",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "IĞDIR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6251",
+        "6297",
+        "7347",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010647",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ISPARTA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010654",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İSTANBUL",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010661",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KAHRAMANMARAŞ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010668",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KAHRAMANMARAŞ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2009",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010675",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "MUĞLA",
+      "ilce": "FETHİYE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6251",
+        "6297",
+        "7347",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010682",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "RİZE",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010689",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ŞANLIURFA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010696",
+      "kurum": "DEVLET SU İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "VAN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010703",
+      "kurum": "DIŞİŞLERİ BAKANLIĞI",
+      "unvan": "HİZMETLİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 7,
+      "nitelikKodlari": [
+        "2001"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010710",
+      "kurum": "DIŞİŞLERİ BAKANLIĞI",
+      "unvan": "ŞOFÖR",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 8,
+      "nitelikKodlari": [
+        "2001",
+        "6506",
+        "7302"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010717",
+      "kurum": "DIŞİŞLERİ BAKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010724",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 20,
+      "nitelikKodlari": [
+        "1101",
+        "2043",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010731",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "1101",
+        "2049",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010738",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 10,
+      "nitelikKodlari": [
+        "1103",
+        "2043",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010745",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "1103",
+        "2049",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010752",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 15,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010759",
+      "kurum": "EGE ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "İZMİR",
+      "ilce": "BORNOVA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2023",
+        "2027"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010766",
+      "kurum": "ERCİYES ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KAYSERİ",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "1103",
+        "2049",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010773",
+      "kurum": "ERCİYES ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KAYSERİ",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 10,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7257",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010780",
+      "kurum": "ERCİYES ÜNİVERSİTESİ",
+      "unvan": "HEMŞİRE",
+      "il": "KAYSERİ",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 33,
+      "nitelikKodlari": [
+        "2125"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010787",
+      "kurum": "GALATASARAY ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "İSTANBUL",
+      "ilce": "BEŞİKTAŞ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010794",
+      "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+      "unvan": "HİZMETLİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 10,
+      "nitelikKodlari": [
+        "2001",
+        "7325"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010801",
+      "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+      "unvan": "HİZMETLİ",
+      "il": "MUĞLA",
+      "ilce": "BODRUM",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "7325"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010808",
+      "kurum": "GELİR İDARESİ BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2071",
+        "7325"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010815",
+      "kurum": "GÜMÜŞHANE ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "GÜMÜŞHANE",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2051"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010822",
+      "kurum": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "HATAY",
+      "ilce": "ANTAKYA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 5,
+      "nitelikKodlari": [
+        "1101",
+        "2043",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010829",
+      "kurum": "HATAY MUSTAFA KEMAL ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "HATAY",
+      "ilce": "ANTAKYA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 58,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010836",
+      "kurum": "KARABÜK ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KARABÜK",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010843",
+      "kurum": "KENTSEL DÖNÜŞÜM BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010850",
+      "kurum": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KIRŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 14,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010857",
+      "kurum": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "KIRŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2011"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010864",
+      "kurum": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "KIRŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010871",
+      "kurum": "KOCAELİ ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KOCAELİ",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
       "kontenjan": 4,
-      "nitelikKodlari": ["2001", "1101", "6262", "7248"],
-      "gecmisTabanPuan": 79.8,
-      "kadroTipi": "657 4/B Sözleşmeli",
-      "ozelNot": "1101 (Erkek) cinsiyet şartı içerir. Profilde cinsiyetinizi seçerek uygunluğunu kesinleştirin."
+      "nitelikKodlari": [
+        "1101",
+        "2043",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010878",
+      "kurum": "KOCAELİ ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "KOCAELİ",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 6,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7300",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010885",
+      "kurum": "KONYA OVASI PROJESİ BÖLGE KALKINMA İDARESİ BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "KONYA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2027",
+        "2051",
+        "2061",
+        "2111",
+        "2112"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010892",
+      "kurum": "MADEN VE PETROL İŞLERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010899",
+      "kurum": "MANİSA CELAL BAYAR ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "MANİSA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "MERKEZ",
+      "kontenjan": 12,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010906",
+      "kurum": "MİLLİ GÜVENLİK KURULU GENEL SEKRETERLİĞİ",
+      "unvan": "GARSON",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2055",
+        "2117"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010913",
+      "kurum": "MİLLİ GÜVENLİK KURULU GENEL SEKRETERLİĞİ",
+      "unvan": "HİZMETLİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 4,
+      "nitelikKodlari": [
+        "2055",
+        "2117"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010920",
+      "kurum": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "NEVŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 31,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010927",
+      "kurum": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ",
+      "unvan": "TEKNİSYEN",
+      "il": "NEVŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010934",
+      "kurum": "ORDU ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ORDU",
+      "ilce": "ALTINORDU",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010941",
+      "kurum": "ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2011"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102010948",
+      "kurum": "ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 5,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010955",
+      "kurum": "ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 4,
+      "nitelikKodlari": [
+        "2001",
+        "6514",
+        "7248",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010962",
+      "kurum": "ÖLÇME, SEÇME VE YERLEŞTİRME MERKEZİ BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010969",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2055",
+        "2117",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010976",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2055",
+        "2117",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010983",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İSTANBUL",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 3,
+      "nitelikKodlari": [
+        "2055",
+        "2117",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010990",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2065"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102010997",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "İZMİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011004",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "KOCAELİ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011011",
+      "kurum": "SOSYAL GÜVENLİK KURUMU BAŞKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "MUĞLA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2051"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011018",
+      "kurum": "TARIM İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "IĞDIR",
+      "ilce": "ARALIK",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011025",
+      "kurum": "TARIM İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KONYA",
+      "ilce": "KADINHANI",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "7257"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011032",
+      "kurum": "TARIM İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ŞANLIURFA",
+      "ilce": "CEYLANPINAR",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2023",
+        "7257"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011039",
+      "kurum": "TARIM İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ŞANLIURFA",
+      "ilce": "CEYLANPINAR",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011046",
+      "kurum": "TARIM İŞLETMELERİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "VETERİNER SAĞLIK TEKNİSYENİ",
+      "il": "KONYA",
+      "ilce": "KADINHANI",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2047"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011053",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ADIYAMAN",
+      "ilce": "KAHTA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011060",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "AFYONKARAHİSAR",
+      "ilce": "BOLVADİN",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2053",
+        "7300",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011067",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "AFYONKARAHİSAR",
+      "ilce": "BOLVADİN",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7300",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011074",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "BALA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011081",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "BEYPAZARI",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011088",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ÇANAKKALE",
+      "ilce": "BİGA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011095",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ÇORUM",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011102",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "EDİRNE",
+      "ilce": "İPSALA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011109",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ESKİŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011116",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ESKİŞEHİR",
+      "ilce": "SİVRİHİSAR",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011123",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "GAZİANTEP",
+      "ilce": "İSLAHİYE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011130",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "GAZİANTEP",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011137",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "GİRESUN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011144",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KAHRAMANMARAŞ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011151",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KAYSERİ",
+      "ilce": "PINARBAŞI",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011158",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KIRIKKALE",
+      "ilce": "BALIŞEYH",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011165",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KIRKLARELİ",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011172",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KOCAELİ",
+      "ilce": "DERİNCE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011179",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KOCAELİ",
+      "ilce": "DERİNCE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011186",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KONYA",
+      "ilce": "AKŞEHİR",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011193",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "KONYA",
+      "ilce": "AKŞEHİR",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011200",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "MARDİN",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011207",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ŞANLIURFA",
+      "ilce": "BOZOVA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011214",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "TEKİRDAĞ",
+      "ilce": "ÇORLU",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011221",
+      "kurum": "TOPRAK MAHSULLERİ OFİSİ GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "TEKİRDAĞ",
+      "ilce": "MALKARA",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2061",
+        "2119",
+        "7324"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011228",
+      "kurum": "TRAKYA ÜNİVERSİTESİ",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "EDİRNE",
+      "ilce": "MERKEZ",
+      "teskilat": "MERKEZ",
+      "kontenjan": 9,
+      "nitelikKodlari": [
+        "1101",
+        "2043",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011235",
+      "kurum": "TÜRK PATENT VE MARKA KURUMU",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 7,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011242",
+      "kurum": "TÜRK PATENT VE MARKA KURUMU",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2009",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011249",
+      "kurum": "TÜRK PATENT VE MARKA KURUMU",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2117",
+        "7248",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011256",
+      "kurum": "TÜRK TARİH KURUMU BAŞKANLIĞI",
+      "unvan": "ŞOFÖR",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6510",
+        "7302"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102011263",
+      "kurum": "TÜRKİYE İLAÇ VE TIBBİ CİHAZ KURUMU",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2013"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011270",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 4,
+      "nitelikKodlari": [
+        "2001",
+        "6506",
+        "7257",
+        "7300",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011277",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANTALYA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011284",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İSTANBUL",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6506",
+        "7257",
+        "7300",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011291",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6506",
+        "7257",
+        "7300",
+        "7302",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011298",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "MANİSA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011305",
+      "kurum": "TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "NEVŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011312",
+      "kurum": "TÜRKİYE İŞ KURUMU GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102011319",
+      "kurum": "TÜRKİYE İŞ KURUMU GENEL MÜDÜRLÜĞÜ",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "TÜM İLÇELER",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2111"
+      ],
+      "kadroTipi": "MEMUR"
+    },
+    {
+      "kadroKodu": "102011326",
+      "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+      "unvan": "TEKNİSYEN",
+      "il": "ESKİŞEHİR",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2061"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011333",
+      "kurum": "TÜRKİYE RAYLI SİSTEM ARAÇLARI SANAYİİ ANONİM ŞİRKETİ",
+      "unvan": "TEKNİSYEN",
+      "il": "SAKARYA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2061"
+      ],
+      "kadroTipi": "KİT SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011340",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6251",
+        "7347",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011347",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "teskilat": "MERKEZ",
+      "kontenjan": 2,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011354",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ANKARA",
+      "ilce": "YENİMAHALLE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011361",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "ÇANAKKALE",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011368",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "İZMİR",
+      "ilce": "KONAK",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011375",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "DESTEK PERSONELİ",
+      "il": "YALOVA",
+      "ilce": "MERKEZ",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2001",
+        "6262",
+        "7348"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
+    },
+    {
+      "kadroKodu": "102011382",
+      "kurum": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI",
+      "unvan": "TEKNİSYEN",
+      "il": "ANKARA",
+      "ilce": "YENİMAHALLE",
+      "teskilat": "TAŞRA",
+      "kontenjan": 1,
+      "nitelikKodlari": [
+        "2023"
+      ],
+      "kadroTipi": "SÖZLEŞMELİ PERSONEL"
     }
   ]
 }

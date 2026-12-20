@@ -10,7 +10,17 @@ import type {
 export type NitelikSozlugu = Record<string, NitelikKoduBilgisi>;
 
 const CALISMA_KOSULU_KODLARI = new Set(['6262', '7247', '7248', '7300']);
-const OZEL_KONTROL_KODLARI = new Set(['7225', '7325', '7348']);
+const OZEL_KONTROL_KODLARI = new Set([
+  '7225',
+  '7257',
+  '7302',
+  '7322',
+  '7324',
+  '7325',
+  '7347',
+  '7348',
+  '7368',
+]);
 
 function isMezuniyetKodu(kod: string): boolean {
   return /^2\d{3}$/.test(kod);
@@ -126,14 +136,18 @@ export function degerlendirNitelikKodlari(
       continue;
     }
 
-    // Genel kurum özel şartları (7225 güvenlik soruşturması, 7325/7348 fiziki/arazi)
+    // Genel kurum özel şartları (7225 güvenlik soruşturması, 7348 destek genel tanımı, 7257/7325 arazi/nakil)
     if (OZEL_KONTROL_KODLARI.has(kod)) {
-      if (kod !== '7225') {
-        kontrolEdilecekKodlar.push(kod);
-        uyarilar.push(
-          `${kod} (${sozluk[kod]?.baslik ?? 'Kurum Özel Koşulu'}): Kılavuzdaki özel şart notunu doğrulayın.`
-        );
+      if (kod === '7225') {
+        continue;
       }
+      if (kod === '7348' && profil.kabulEdilenCalismaKosullari.temizlikDestek) {
+        continue;
+      }
+      kontrolEdilecekKodlar.push(kod);
+      uyarilar.push(
+        `${kod} (${sozluk[kod]?.baslik ?? 'Kurum Özel Koşulu'}): Kılavuzdaki özel şart notunu doğrulayın.`
+      );
       continue;
     }
 

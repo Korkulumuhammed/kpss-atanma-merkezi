@@ -1,15 +1,39 @@
 {
+  "1101": {
+    "kod": "1101",
+    "kategori": "cinsiyet",
+    "baslik": "Cinsiyeti Erkek Olmak",
+    "aciklama": "Bu kadroya yalnızca erkek adaylar başvurabilir."
+  },
+  "1103": {
+    "kod": "1103",
+    "kategori": "cinsiyet",
+    "baslik": "Cinsiyeti Kadın Olmak",
+    "aciklama": "Bu kadroya yalnızca kadın adaylar başvurabilir."
+  },
   "2001": {
     "kod": "2001",
     "kategori": "mezuniyet",
     "baslik": "Herhangi Bir Ortaöğretim (Lise) Mezunu",
     "aciklama": "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak (Düz lise, Anadolu lisesi, Açık Öğretim Lisesi, Meslek lisesi vb. tüm lise mezunları)."
   },
+  "2009": {
+    "kod": "2009",
+    "kategori": "mezuniyet",
+    "baslik": "Bahçecilik / Tarım Teknolojileri Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Bahçecilik veya Tarım Teknolojileri alan/dallarından mezun olmak."
+  },
   "2011": {
     "kod": "2011",
     "kategori": "mezuniyet",
     "baslik": "Bilişim Teknolojileri Alanı",
     "aciklama": "Ortaöğretim kurumlarının Bilişim Teknolojileri alanı ve dallarından mezun olmak."
+  },
+  "2013": {
+    "kod": "2013",
+    "kategori": "mezuniyet",
+    "baslik": "Biyomedikal Cihaz Teknolojileri Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Biyomedikal Cihaz Teknolojileri alanı ve dallarından mezun olmak."
   },
   "2017": {
     "kod": "2017",
@@ -22,6 +46,18 @@
     "kategori": "mezuniyet",
     "baslik": "Elektrik-Elektronik Teknolojisi Alanı",
     "aciklama": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi veya Endüstriyel Otomasyon Teknolojileri alanından mezun olmak."
+  },
+  "2027": {
+    "kod": "2027",
+    "kategori": "mezuniyet",
+    "baslik": "Gemi Yapımı / Denizcilik Alanı",
+    "aciklama": "Ortaöğretim kurumlarının ilgili teknik meslek lisesi alan/dallarından mezun olmak."
+  },
+  "2043": {
+    "kod": "2043",
+    "kategori": "mezuniyet",
+    "baslik": "Hasta ve Yaşlı Hizmetleri / Sağlık Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri veya ilgili alan/dallarından mezun olmak."
   },
   "2047": {
     "kod": "2047",
@@ -41,17 +77,47 @@
     "baslik": "İnşaat Teknolojisi Alanı",
     "aciklama": "Ortaöğretim kurumlarının İnşaat Teknolojisi veya Ahşap Teknolojisi alanından mezun olmak."
   },
+  "2053": {
+    "kod": "2053",
+    "kategori": "mezuniyet",
+    "baslik": "Kimya Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Kimya Teknolojisi alanı ve dallarından mezun olmak."
+  },
+  "2055": {
+    "kod": "2055",
+    "kategori": "mezuniyet",
+    "baslik": "Konaklama / Yiyecek İçecek Hizmetleri Alanı",
+    "aciklama": "Ortaöğretim kurumlarının ilgili mesleki alan ve dallarından mezun olmak."
+  },
   "2061": {
     "kod": "2061",
     "kategori": "mezuniyet",
     "baslik": "Makine Teknolojisi Alanı",
     "aciklama": "Ortaöğretim kurumlarının Makine Teknolojisi alanı ve dallarından mezun olmak."
   },
+  "2063": {
+    "kod": "2063",
+    "kategori": "mezuniyet",
+    "baslik": "Matbaa / Grafik ve Fotoğraf Alanı",
+    "aciklama": "Ortaöğretim kurumlarının ilgili teknik alan/dallarından mezun olmak."
+  },
+  "2065": {
+    "kod": "2065",
+    "kategori": "mezuniyet",
+    "baslik": "Metal / Metalürji Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Metal Teknolojisi alanı ve dallarından mezun olmak."
+  },
   "2069": {
     "kod": "2069",
     "kategori": "mezuniyet",
     "baslik": "Muhasebe ve Finansman Alanı",
     "aciklama": "Ortaöğretim kurumlarının Muhasebe ve Finansman alanı ve dallarından mezun olmak."
+  },
+  "2071": {
+    "kod": "2071",
+    "kategori": "mezuniyet",
+    "baslik": "Mobilya ve İç Mekan Tasarımı Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Mobilya ve İç Mekan Tasarımı / Ahşap Teknolojisi alanından mezun olmak."
   },
   "2086": {
     "kod": "2086",
@@ -65,17 +131,35 @@
     "baslik": "Sağlık Hizmetleri / Hemşirelik Alanı",
     "aciklama": "Sağlık Meslek Lisesi ilgili sağlık alan ve dallarından mezun olmak."
   },
-  "1101": {
-    "kod": "1101",
-    "kategori": "cinsiyet",
-    "baslik": "Cinsiyeti Erkek Olmak",
-    "aciklama": "Bu kadroya yalnızca erkek adaylar başvurabilir."
+  "2111": {
+    "kod": "2111",
+    "kategori": "mezuniyet",
+    "baslik": "Tesisat Teknolojisi ve İklimlendirme Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Tesisat Teknolojisi ve İklimlendirme alanı ve dallarından mezun olmak."
   },
-  "1103": {
-    "kod": "1103",
-    "kategori": "cinsiyet",
-    "baslik": "Cinsiyeti Kadın Olmak",
-    "aciklama": "Bu kadroya yalnızca kadın adaylar başvurabilir."
+  "2112": {
+    "kod": "2112",
+    "kategori": "mezuniyet",
+    "baslik": "Uçak Bakım / Motorlu Araçlar Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının ilgili teknik alan/dallarından mezun olmak."
+  },
+  "2117": {
+    "kod": "2117",
+    "kategori": "mezuniyet",
+    "baslik": "Yiyecek İçecek Hizmetleri (Aşçılık) Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanı ve dallarından mezun olmak."
+  },
+  "2119": {
+    "kod": "2119",
+    "kategori": "mezuniyet",
+    "baslik": "Özel Mesleki Ortaöğretim Alanı",
+    "aciklama": "KPSS-2026/2 Ortaöğretim Nitelik Kodları kılavuzundaki 2119 özel lise alanından mezun olmak."
+  },
+  "2125": {
+    "kod": "2125",
+    "kategori": "mezuniyet",
+    "baslik": "Özel Mesleki Ortaöğretim Alanı",
+    "aciklama": "KPSS-2026/2 Ortaöğretim Nitelik Kodları kılavuzundaki 2125 özel lise alanından mezun olmak."
   },
   "6225": {
     "kod": "6225",
@@ -83,35 +167,47 @@
     "baslik": "Bilgisayar İşletmenliği Sertifikası",
     "aciklama": "M.E.B.'den onaylı Bilgisayar İşletmeni Sertifikası sahibi olmak veya lisede bilgisayar dersi gördüğünü transkript ile belgelemek."
   },
+  "6251": {
+    "kod": "6251",
+    "kategori": "sertifika",
+    "baslik": "MEB Doğalgaz Kalorifer Ateşçiliği Sertifikası",
+    "aciklama": "Milli Eğitim Bakanlığı onaylı Doğalgaz Kalorifer Ateşçiliği sertifikasına sahip olmak."
+  },
   "6262": {
     "kod": "6262",
     "kategori": "calisma_kosulu",
     "baslik": "Temizlik / Destek Hizmetleri Görevi",
     "aciklama": "İç ve dış mekan temizlik, bakım, taşıma ve destek hizmetlerinde görevlendirilmeyi kabul etmek."
   },
+  "6297": {
+    "kod": "6297",
+    "kategori": "sertifika",
+    "baslik": "MEB Kalorifer Ateşçiliği Sertifikası",
+    "aciklama": "Milli Eğitim Bakanlığı onaylı Kalorifer Ateşçiliği (katı/sıvı yakıt veya genel) sertifikasına sahip olmak."
+  },
   "6506": {
     "kod": "6506",
     "kategori": "ehliyet",
     "baslik": "B Sınıfı Sürücü Belgesi",
-    "aciklama": "Son başvuru tarihi itibarıyla geçerli B sınıfı sürücü belgesine sahip olmak."
+    "aciklama": "Son tercih günü (24 Aralık 2026) itibarıyla geçerli B sınıfı sürücü belgesine sahip olmak."
   },
   "6510": {
     "kod": "6510",
     "kategori": "ehliyet",
     "baslik": "C Sınıfı Sürücü Belgesi",
-    "aciklama": "Son başvuru tarihi itibarıyla geçerli C sınıfı sürücü belgesine sahip olmak."
+    "aciklama": "Son tercih günü itibarıyla geçerli C sınıfı sürücü belgesine sahip olmak."
   },
   "6514": {
     "kod": "6514",
     "kategori": "ehliyet",
     "baslik": "D Sınıfı Sürücü Belgesi",
-    "aciklama": "Son başvuru tarihi itibarıyla geçerli D (eski E) sınıfı sürücü belgesine sahip olmak."
+    "aciklama": "Son tercih günü itibarıyla geçerli D (eski E) sınıfı sürücü belgesine sahip olmak."
   },
   "6516": {
     "kod": "6516",
     "kategori": "ehliyet",
     "baslik": "CE Sınıfı Sürücü Belgesi",
-    "aciklama": "Son başvuru tarihi itibarıyla geçerli CE sınıfı sürücü belgesine sahip olmak."
+    "aciklama": "Son tercih günü itibarıyla geçerli CE sınıfı sürücü belgesine sahip olmak."
   },
   "6551": {
     "kod": "6551",
@@ -143,22 +239,58 @@
     "baslik": "Vardiyalı Çalışma Koşulu",
     "aciklama": "24 saat esasına göre vardiyalı / nöbet usulü çalışmasına engel bir durumu bulunmamak."
   },
+  "7257": {
+    "kod": "7257",
+    "kategori": "ozel_sart",
+    "baslik": "Seyahat / Arazide Çalışmaya Uygun Olmak",
+    "aciklama": "Görevin gerektirdiği şehir içi/dışı seyahat ve arazi şartlarında çalışmaya engel bir durumu bulunmamak."
+  },
   "7300": {
     "kod": "7300",
     "kategori": "calisma_kosulu",
     "baslik": "Vardiya / Saha Özel Koşulu",
     "aciklama": "Bu kadroda vardiya sistemi, arazi veya esnek çalışma uygulanır; kılavuzdaki kurum özel şartını okuyunuz."
   },
+  "7302": {
+    "kod": "7302",
+    "kategori": "ozel_sart",
+    "baslik": "Şoför Özel Başvuru Şartı",
+    "aciklama": "Kılavuzdaki 'Başvurma Özel Şartları — Şoför' maddesini inceleyin (ehliyet sınıfı ve görev koşulları)."
+  },
+  "7322": {
+    "kod": "7322",
+    "kategori": "ozel_sart",
+    "baslik": "Kurum Özel Çalışma Şartı (7322)",
+    "aciklama": "KPSS-2026/2 Özel Koşullar PDF dosyasındaki 7322 kodlu kurum özel şartını mutlaka okuyunuz."
+  },
+  "7324": {
+    "kod": "7324",
+    "kategori": "ozel_sart",
+    "baslik": "Kurum Özel Çalışma Şartı (7324)",
+    "aciklama": "KPSS-2026/2 Özel Koşullar PDF dosyasındaki 7324 kodlu kurum özel şartını mutlaka okuyunuz."
+  },
   "7325": {
     "kod": "7325",
     "kategori": "ozel_sart",
-    "baslik": "Kurum Özel Fiziki / Sağlık Koşulu",
-    "aciklama": "İlgili kurumun KPSS-2026/2 kılavuzundaki özel sağlık, boy-kilo veya saha koşulunu taşımak gerekir."
+    "baslik": "Kurum Özel Nakil / Görev Şartı (GİB vb.)",
+    "aciklama": "İlgili kurumun (ör. GİB) belirli süre görev yapma / nakil kısıtlaması veya özel şartını içerir."
+  },
+  "7347": {
+    "kod": "7347",
+    "kategori": "ozel_sart",
+    "baslik": "Kaloriferci Özel Başvuru Şartı",
+    "aciklama": "KPSS-2026/2 Özel Koşullar PDF dosyasındaki 'Kaloriferci' özel şartını (sertifika/eğitim belgesi) kontrol ediniz."
   },
   "7348": {
     "kod": "7348",
     "kategori": "ozel_sart",
-    "baslik": "Kurum Özel Görev / Seyahat Koşulu",
-    "aciklama": "Şehir dışı görevlendirme ve arazi şartlarında çalışmaya engel durumu bulunmamak."
+    "baslik": "Destek Personeli Genel Görev Tanımı",
+    "aciklama": "Temizlik, taşıma, evrak/eşya dağıtımı ve basit bakım gibi genel destek personeli görev şartını belirtir."
+  },
+  "7368": {
+    "kod": "7368",
+    "kategori": "ozel_sart",
+    "baslik": "Kurum Özel Koşulu (7368)",
+    "aciklama": "KPSS-2026/2 Özel Koşullar PDF dosyasındaki 7368 kodlu kurum özel şartını mutlaka okuyunuz."
   }
 }

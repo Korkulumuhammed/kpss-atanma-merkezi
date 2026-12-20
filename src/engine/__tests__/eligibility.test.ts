@@ -100,6 +100,17 @@ describe('degerlendirNitelikKodlari (Puan Yakma Koruması)', () => {
     expect(res.durum).toBe('kosullu_kontrol');
     expect(res.kontrolEdilecekKodlar).toContain('7247');
   });
+
+  it('Resmi KPSS-2026/2 Destek Personeli (2001+6262+7348) temizlik kabulü açıkken uygun döner', () => {
+    const res = degerlendirNitelikKodlari(['2001', '6262', '7348'], baseProfil, sozluk, '2026-12-24');
+    expect(res.durum).toBe('uygun');
+    expect(res.puanYakmaRiski).toBe(false);
+  });
+
+  it('Kalorifer sertifikası (6251) ve D ehliyet (6514) profilde yokken uygun_degil döner', () => {
+    expect(degerlendirNitelikKodlari(['2001', '6251'], baseProfil, sozluk, '2026-12-24').durum).toBe('uygun_degil');
+    expect(degerlendirNitelikKodlari(['2001', '6514'], baseProfil, sozluk, '2026-12-24').durum).toBe('uygun_degil');
+  });
 });
 
 describe('degerlendirKamuIlani & hesaplaMerkeziStrateji', () => {

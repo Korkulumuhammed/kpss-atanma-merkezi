@@ -220,7 +220,10 @@ export async function extractPdfLinesFromBuffer(
   data: ArrayBuffer | Uint8Array,
   options?: { maxPages?: number; isNode?: boolean }
 ): Promise<string[]> {
-  const bytes = data instanceof Uint8Array ? data : new Uint8Array(data);
+  const bytes =
+    data instanceof ArrayBuffer
+      ? new Uint8Array(data)
+      : new Uint8Array(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength));
 
   const pdfjs = options?.isNode
     ? await import('pdfjs-dist/legacy/build/pdf.mjs')
@@ -282,10 +285,119 @@ export async function extractPdfLinesFromBuffer(
   return allLines;
 }
 
+/**
+ * Resmi ÖSYM KPSS Tablo-1 PDF'lerinin sabit X-koordinatlı sütun yapısını kullanarak
+ * 9 haneli kadro kodu, kurum, istihdam şekli, unvan, il, ilçe, teşkilat, adet ve nitelik
+ * kodlarını kayıpsız ayrıştırır; standart dışı PDF'lerde satır tabanlı ayrıştırıcıya düşer.
+ */
+export async function parseOsymTablo1PdfBuffer(
+  data: ArrayBuffer | Uint8Array,
+  options?: { isNode?: boolean }
+): Promise<{ kadrolar: MerkeziKadro[]; uyarilar: string[] }> {
+  const bytes =
+    data instanceof ArrayBuffer
+      ? new Uint8Array(data)
+      : new Uint8Array(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength));
+  const pdfjs = options?.isNode
+    ? await import('pdfjs-dist/legacy/build/pdf.mjs')
+    : await import('pdfjs-dist');
+
+  if (!options?.isNode && pdfjs.GlobalWorkerOptions) {
+    const workerModule = await import('pdfjs-dist/build/pdf.worker.min.mjs?url');
+    pdfjs.GlobalWorkerOptions.workerSrc = workerModule.default;
+  }
+
+  const loadingTask = pdfjs.getDocument({
+    data: bytes,
+    useSystemFonts: true,
+    verbosity: 0,
+  });
+
+  const pdfDoc = await loadingTask.promise;
+  const xParsed: MerkeziKadro[] = [];
+  const seenCodes = new Set<string>();
+  const fallbackLines: string[] = [];
+
+  for (let p = 1; p <= pdfDoc.numPages; p++) {
+    const page = await pdfDoc.getPage(p);
+    const textContent = await page.getTextContent();
+    const rowBuckets: { y: number; items: { x: number; str: string }[] }[] = [];
+
+    for (const rawItem of textContent.items as TextItemLike[]) {
+      const str = (rawItem.str ?? '').trim();
+      if (!str) continue;
+      const x = Math.round(rawItem.transform ? rawItem.transform[4] : 0);
+      const y = Math.round(rawItem.transform ? rawItem.transform[5] : 0);
+      let bucket = rowBuckets.find((b) => Math.abs(b.y - y) <= 3);
+      if (!bucket) {
+        bucket = { y, items: [] };
+        rowBuckets.push(bucket);
+      }
+      bucket.items.push({ x, str });
+    }
+
+    rowBuckets.sort((a, b) => b.y - a.y);
+    for (const bucket of rowBuckets) {
+      bucket.items.sort((a, b) => a.x - b.x);
+      const lineText = bucket.items
+        .map((i) => i.str)
+        .join(' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (lineText) fallbackLines.push(lineText);
+
+      const first = bucket.items.find((i) => i.x < 60);
+      if (!first || !/^\d{9}$/.test(first.str)) continue;
+      if (seenCodes.has(first.str)) continue;
+
+      const col = (min: number, max: number) =>
+        bucket.items
+          .filter((i) => i.x >= min && i.x < max)
+          .map((i) => i.str)
+          .join(' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+
+      const kurum = col(105, 305);
+      const kadroTipi = col(305, 390);
+      const unvan = col(390, 490);
+      const il = col(490, 554);
+      const ilce = col(554, 603);
+      const teskilat = col(603, 635);
+      const rawAdet = Number(col(685, 705).replace(/[^\d]/g, ''));
+      const nitelikKodlari = bucket.items
+        .filter((i) => i.x >= 705 && /^\d{4}$/.test(i.str))
+        .map((i) => i.str);
+
+      if (kurum && unvan && il && Number.isFinite(rawAdet) && rawAdet > 0) {
+        seenCodes.add(first.str);
+        xParsed.push({
+          kadroKodu: first.str,
+          kurum,
+          unvan,
+          il,
+          ilce: ilce || undefined,
+          teskilat: teskilat || undefined,
+          kontenjan: rawAdet,
+          nitelikKodlari: Array.from(new Set(nitelikKodlari)),
+          kadroTipi: kadroTipi || undefined,
+        });
+      }
+    }
+  }
+
+  await loadingTask.destroy();
+
+  if (xParsed.length >= 10) {
+    return { kadrolar: xParsed, uyarilar: [] };
+  }
+
+  return parseOsymTablo1PdfLines(fallbackLines);
+}
+
 export async function parsePdfFile(file: File): Promise<ParseResult> {
   const buffer = await file.arrayBuffer();
-  const lines = await extractPdfLinesFromBuffer(buffer);
-  const { kadrolar, uyarilar } = parseOsymTablo1PdfLines(lines);
+  const { kadrolar, uyarilar } = await parseOsymTablo1PdfBuffer(buffer);
   return { kadrolar, uyarilar, kaynakTipi: 'pdf' };
 }
 
