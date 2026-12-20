@@ -1,5 +1,5 @@
 {
-  "sonTarama": "2026-12-20T14:01:37.605Z",
+  "sonTarama": "2026-12-20T19:09:38.575Z",
   "durum": "canli_guncel",
   "kaynaklar": [
     {
@@ -12,9 +12,10 @@
     {
       "id": "kamuilan",
       "ad": "Kamu İlan (SBB)",
-      "durum": "basarili",
-      "bulunan": 35,
-      "url": "https://kamuilan.sbb.gov.tr"
+      "durum": "hata",
+      "bulunan": 0,
+      "url": "https://kamuilan.sbb.gov.tr",
+      "hataMesaji": "HTTP 403 (https://kamuilan.sbb.gov.tr/)"
     },
     {
       "id": "kariyerkapisi",
