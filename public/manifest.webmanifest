@@ -1,0 +1,19 @@
+{
+  "name": "KPSS Atanma Merkezi — P94 Takip & Tercih Robotu",
+  "short_name": "KPSS Atanma",
+  "description": "KPSS Ortaöğretim P94 merkezi atama tercih robotu, nitelik filtresi ve anlık kamu alımları takip uygulaması.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "lang": "tr",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

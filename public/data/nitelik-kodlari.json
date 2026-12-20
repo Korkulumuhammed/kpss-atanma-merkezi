@@ -1,0 +1,164 @@
+{
+  "2001": {
+    "kod": "2001",
+    "kategori": "mezuniyet",
+    "baslik": "Herhangi Bir Ortaöğretim (Lise) Mezunu",
+    "aciklama": "Ortaöğretim kurumlarının herhangi bir alanından mezun olmak (Düz lise, Anadolu lisesi, Açık Öğretim Lisesi, Meslek lisesi vb. tüm lise mezunları)."
+  },
+  "2011": {
+    "kod": "2011",
+    "kategori": "mezuniyet",
+    "baslik": "Bilişim Teknolojileri Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Bilişim Teknolojileri alanı ve dallarından mezun olmak."
+  },
+  "2017": {
+    "kod": "2017",
+    "kategori": "mezuniyet",
+    "baslik": "Çocuk Gelişimi ve Eğitimi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Çocuk Gelişimi ve Eğitimi alanı ve dallarından mezun olmak."
+  },
+  "2023": {
+    "kod": "2023",
+    "kategori": "mezuniyet",
+    "baslik": "Elektrik-Elektronik Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Elektrik-Elektronik Teknolojisi veya Endüstriyel Otomasyon Teknolojileri alanından mezun olmak."
+  },
+  "2047": {
+    "kod": "2047",
+    "kategori": "mezuniyet",
+    "baslik": "Hayvan Yetiştiriciliği ve Sağlığı Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Hayvan Sağlığı / Veteriner Sağlık dalından mezun olmak."
+  },
+  "2049": {
+    "kod": "2049",
+    "kategori": "mezuniyet",
+    "baslik": "İmam Hatip Alanı",
+    "aciklama": "İmam Hatip Lisesi veya Anadolu İmam Hatip Lisesi mezunu olmak."
+  },
+  "2051": {
+    "kod": "2051",
+    "kategori": "mezuniyet",
+    "baslik": "İnşaat Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının İnşaat Teknolojisi veya Ahşap Teknolojisi alanından mezun olmak."
+  },
+  "2061": {
+    "kod": "2061",
+    "kategori": "mezuniyet",
+    "baslik": "Makine Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Makine Teknolojisi alanı ve dallarından mezun olmak."
+  },
+  "2069": {
+    "kod": "2069",
+    "kategori": "mezuniyet",
+    "baslik": "Muhasebe ve Finansman Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Muhasebe ve Finansman alanı ve dallarından mezun olmak."
+  },
+  "2086": {
+    "kod": "2086",
+    "kategori": "mezuniyet",
+    "baslik": "Raylı Sistemler Teknolojisi Alanı",
+    "aciklama": "Ortaöğretim kurumlarının Raylı Sistemler Teknolojisi alanından mezun olmak."
+  },
+  "2095": {
+    "kod": "2095",
+    "kategori": "mezuniyet",
+    "baslik": "Sağlık Hizmetleri / Hemşirelik Alanı",
+    "aciklama": "Sağlık Meslek Lisesi ilgili sağlık alan ve dallarından mezun olmak."
+  },
+  "1101": {
+    "kod": "1101",
+    "kategori": "cinsiyet",
+    "baslik": "Cinsiyeti Erkek Olmak",
+    "aciklama": "Bu kadroya yalnızca erkek adaylar başvurabilir."
+  },
+  "1103": {
+    "kod": "1103",
+    "kategori": "cinsiyet",
+    "baslik": "Cinsiyeti Kadın Olmak",
+    "aciklama": "Bu kadroya yalnızca kadın adaylar başvurabilir."
+  },
+  "6225": {
+    "kod": "6225",
+    "kategori": "sertifika",
+    "baslik": "Bilgisayar İşletmenliği Sertifikası",
+    "aciklama": "M.E.B.'den onaylı Bilgisayar İşletmeni Sertifikası sahibi olmak veya lisede bilgisayar dersi gördüğünü transkript ile belgelemek."
+  },
+  "6262": {
+    "kod": "6262",
+    "kategori": "calisma_kosulu",
+    "baslik": "Temizlik / Destek Hizmetleri Görevi",
+    "aciklama": "İç ve dış mekan temizlik, bakım, taşıma ve destek hizmetlerinde görevlendirilmeyi kabul etmek."
+  },
+  "6506": {
+    "kod": "6506",
+    "kategori": "ehliyet",
+    "baslik": "B Sınıfı Sürücü Belgesi",
+    "aciklama": "Son başvuru tarihi itibarıyla geçerli B sınıfı sürücü belgesine sahip olmak."
+  },
+  "6510": {
+    "kod": "6510",
+    "kategori": "ehliyet",
+    "baslik": "C Sınıfı Sürücü Belgesi",
+    "aciklama": "Son başvuru tarihi itibarıyla geçerli C sınıfı sürücü belgesine sahip olmak."
+  },
+  "6514": {
+    "kod": "6514",
+    "kategori": "ehliyet",
+    "baslik": "D Sınıfı Sürücü Belgesi",
+    "aciklama": "Son başvuru tarihi itibarıyla geçerli D (eski E) sınıfı sürücü belgesine sahip olmak."
+  },
+  "6516": {
+    "kod": "6516",
+    "kategori": "ehliyet",
+    "baslik": "CE Sınıfı Sürücü Belgesi",
+    "aciklama": "Son başvuru tarihi itibarıyla geçerli CE sınıfı sürücü belgesine sahip olmak."
+  },
+  "6551": {
+    "kod": "6551",
+    "kategori": "sertifika",
+    "baslik": "Özel Güvenlik Görevlisi Kimlik Kartı",
+    "aciklama": "5188 sayılı kanun kapsamında geçerli Silahlı/Silahsız Özel Güvenlik Görevlisi Kimlik Kartına sahip olmak."
+  },
+  "6562": {
+    "kod": "6562",
+    "kategori": "sertifika",
+    "baslik": "SRC Belgesi",
+    "aciklama": "Karayolu Taşıma Yönetmeliği kapsamında geçerli SRC mesleki yeterlilik belgesine sahip olmak."
+  },
+  "7225": {
+    "kod": "7225",
+    "kategori": "ozel_sart",
+    "baslik": "Güvenlik Tahkikatı Olumlu Olmak",
+    "aciklama": "Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması şartı aranır."
+  },
+  "7247": {
+    "kod": "7247",
+    "kategori": "calisma_kosulu",
+    "baslik": "Tehlikeli / Çok Tehlikeli İşlerde Çalışabilir",
+    "aciklama": "Tehlikeli ve çok tehlikeli işlerde çalışmasına engel bir sağlık durumu bulunmamak."
+  },
+  "7248": {
+    "kod": "7248",
+    "kategori": "calisma_kosulu",
+    "baslik": "Vardiyalı Çalışma Koşulu",
+    "aciklama": "24 saat esasına göre vardiyalı / nöbet usulü çalışmasına engel bir durumu bulunmamak."
+  },
+  "7300": {
+    "kod": "7300",
+    "kategori": "calisma_kosulu",
+    "baslik": "Vardiya / Saha Özel Koşulu",
+    "aciklama": "Bu kadroda vardiya sistemi, arazi veya esnek çalışma uygulanır; kılavuzdaki kurum özel şartını okuyunuz."
+  },
+  "7325": {
+    "kod": "7325",
+    "kategori": "ozel_sart",
+    "baslik": "Kurum Özel Fiziki / Sağlık Koşulu",
+    "aciklama": "İlgili kurumun KPSS-2026/2 kılavuzundaki özel sağlık, boy-kilo veya saha koşulunu taşımak gerekir."
+  },
+  "7348": {
+    "kod": "7348",
+    "kategori": "ozel_sart",
+    "baslik": "Kurum Özel Görev / Seyahat Koşulu",
+    "aciklama": "Şehir dışı görevlendirme ve arazi şartlarında çalışmaya engel durumu bulunmamak."
+  }
+}

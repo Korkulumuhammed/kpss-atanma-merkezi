@@ -1,0 +1,56 @@
+name: Kamu Alımları Otomatik Tarama & E-posta Bildirimi
+
+on:
+  schedule:
+    # Her 3 saatte bir çalışır (0 TL ücretsiz GitHub Actions kotası içinde)
+    - cron: '0 */3 * * *'
+    # Her sabah 09:00 TR saati (06:00 UTC) günlük özet
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Kamu İlanlarını Tara ve Uygun Olanları Mail At
+        env:
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          APP_PUBLIC_URL: ${{ secrets.APP_PUBLIC_URL }}
+          B_EHLIYET_AKTIF: ${{ vars.B_EHLIYET_AKTIF || 'false' }}
+          ONCELIKLI_ILLER: ${{ vars.ONCELIKLI_ILLER || '' }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 6 * * *" ]; then
+            npx tsx scraper/index.ts --daily-digest
+          else
+            npx tsx scraper/index.ts
+          fi
+
+      - name: Güncel İlanları Kaydet (Değişiklik Varsa)
+        run: |
+          git config user.name "kpss-atanma-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add public/data/ilanlar.json public/data/meta.json public/data/gunluk-analiz.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: güncel kamu alımları taraması"
+            git push
+          else
+            echo "Yeni değişiklik yok."
+          fi

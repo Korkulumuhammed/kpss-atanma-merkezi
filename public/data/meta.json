@@ -1,0 +1,34 @@
+{
+  "sonTarama": "2026-12-20T14:01:37.605Z",
+  "durum": "canli_guncel",
+  "kaynaklar": [
+    {
+      "id": "osym",
+      "ad": "ÖSYM Duyurular",
+      "durum": "basarili",
+      "bulunan": 1,
+      "url": "https://www.osym.gov.tr"
+    },
+    {
+      "id": "kamuilan",
+      "ad": "Kamu İlan (SBB)",
+      "durum": "basarili",
+      "bulunan": 35,
+      "url": "https://kamuilan.sbb.gov.tr"
+    },
+    {
+      "id": "kariyerkapisi",
+      "ad": "Kariyer Kapısı",
+      "durum": "basarili",
+      "bulunan": 0,
+      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+      "id": "ilangov",
+      "ad": "ilan.gov.tr Kamu",
+      "durum": "basarili",
+      "bulunan": 0,
+      "url": "https://www.ilan.gov.tr"
+    }
+  ]
+}

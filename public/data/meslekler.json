@@ -1,0 +1,235 @@
+[
+  {
+    "id": "hizmetli-4a",
+    "ad": "Hizmetli (Kadrolu — 657 4/A)",
+    "statu": "657 sayılı DMK — Yardımcı Hizmetler Sınıfı (YHS)",
+    "eslesmeAnahtarlari": ["hizmetli", "kaloriferci", "dağıtıcı", "bekçi", "bahçıvan", "aşçı"],
+    "netMaasMin": 57300,
+    "netMaasMax": 59800,
+    "ortalamaNetMaas": 58500,
+    "gunlukGorevler": [
+      "Kurum içi evrak getir-götür, posta ve dosyalama desteği sağlamak",
+      "Çalışma alanlarının, toplantı salonlarının ve ortak alanların temizlik ve düzenini yürütmek",
+      "Büro malzemesi, depo/kargo taşıma ve basit bakım işlerine destek olmak",
+      "Kurum amirinin verdiği genel yardımcı hizmet görevlerini yerine getirmek"
+    ],
+    "avantajlar": [
+      "657 4/A daimi memur güvencesi (işten çıkarılma riski son derece düşüktür)",
+      "Düzenli mesai (çoğu kurumda 08:00–17:00, hafta sonu tatil)",
+      "İleride Görevde Yükselme Sınavı (GYS) veya üst öğrenim bitirince ünvan değişikliğiyle düz memur/VHKİ’ye geçme imkanı",
+      "Sendika, aile/çocuk yardımı ve yıllık izin hakları"
+    ],
+    "zorluklar": [
+      "Yardımcı Hizmetler Sınıfı (YHS) nedeniyle net maaş GİH memurluğuna ve 4/B/KİT kadrolarına göre daha düşüktür",
+      "Fiziksel efor (ayakta çalışma, temizlik, taşıma) gerektirebilir",
+      "İlk atamada belirli kurumlarda tayin için bekleme süresi olabilir"
+    ],
+    "tayinNakilHakki": "4/A kadrolu olduğu için adaylık kalktıktan sonra (1–2 yıl) kurum içi yer değiştirme, eş/sağlık durumu ve muvafakatle kurumlar arası nakil hakkı vardır.",
+    "yukselmeImkani": "Kurumların açtığı Görevde Yükselme Sınavı (GYS) ile Memur / VHKİ / Şef kadrolarına yükselme; üniversite bitirince Ünvan Değişikliği imkanı.",
+    "calismaDuzeni": "Genellikle hafta içi 08:00–17:00; hastane, yurt veya vardiyalı kurumlarda nöbet/vardiya sistemi olabilir.",
+    "kpss8190Notu": "81,90 P94 puanıyla doğu/küçük Anadolu illerinde ve yüksek kontenjanlı 6262 temizlik şartlı kadrolarda merkezi atamada ulaşılabilir başlıca hedeflerdendir.",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi (%13,52 zamlı) bekar, ek ödeneksiz yaklaşık net başlangıç maaş bandıdır."
+  },
+  {
+    "id": "destek-personeli-4b",
+    "ad": "Destek Personeli (Sözleşmeli — 657 4/B)",
+    "statu": "657 4/B Sözleşmeli Personel",
+    "eslesmeAnahtarlari": ["destek personeli", "temizlik", "bakım", "iklimlendirme", "şoför dışı destek"],
+    "netMaasMin": 63800,
+    "netMaasMax": 66200,
+    "ortalamaNetMaas": 64800,
+    "gunlukGorevler": [
+      "Üniversite, hastane, bakanlık veya KYK birimlerinde temizlik, hijyen ve düzen hizmetleri",
+      "Yemekhane, çamaşırhane, depo veya teknik bakım birimlerine yardımcı destek",
+      "Evrak, malzeme sevkiyatı ve ziyaretçi yönlendirme işleri",
+      "Kurumun ihtiyacına göre vardiyalı veya gündüz vardiya nöbet görevleri"
+    ],
+    "avantajlar": [
+      "2026 Temmuz–Aralık döneminde başlangıç net maaşı 4/A Hizmetli’ye göre belirgin biçimde daha yüksektir (~63.800–66.200 TL)",
+      "Mülakatsız (doğrudan KPSS P94 puan sıralamasıyla) çok sık alım yapılır — 81,90 puan için en büyük fırsat kapısıdır",
+      "3+1 sistemiyle 3 yıl sonunda 4/A kadrosuna geçiş hakkı vardır",
+      "Üniversite ve hastane dışındaki bakanlık taşra birimlerinde düzenli mesai imkanı"
+    ],
+    "zorluklar": [
+      "3+1 kuralı nedeniyle ilk 3 yıl (eş/sağlık mazereti hariç) tayin hakkı kısıtlıdır",
+      "Sözleşmeli dönemde istifa edilirse 1 yıl boyunca tekrar 4/B alımlarına başvurulamama kuralı (ceza) vardır",
+      "Temizlik/bakım iş yükü özellikle hastane ve yurtlarda yoğun olabilir"
+    ],
+    "tayinNakilHakki": "3 yıl sözleşmeli görev sonrası 4/A kadrosuna geçilir; 4. yıl sonunda tayin hakkı doğar. Eş durumu ve sağlık mazereti şartlar tutarsa daha erken uygulanabilir.",
+    "yukselmeImkani": "3+1 kadroya geçtikten sonra GYS sınavlarıyla Memur / VHKİ / Büro Personeli kadrolarına yükselme imkanı doğar.",
+    "calismaDuzeni": "Kuruma göre değişir: bakanlıklarda gündüz mesai; üniversite hastaneleri ve KYK yurtlarında vardiyalı sistem (7248/7300).",
+    "kpss8190Notu": "Yıl boyunca Kariyer Kapısı’nda 60–70 P94 barajıyla açılan mülakatsız 4/B Destek Personeli alımlarında 81,90 puan çok güçlü rekabet avantajı sağlar!",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi (%13,52 zamlı) lise/ortaöğretim mezunu yeni başlayan bekar yaklaşık net maaş bandıdır."
+  },
+  {
+    "id": "kit-destek-399",
+    "ad": "KİT Hizmetli / Destek Personeli (399 KHK)",
+    "statu": "399 Sayılı KHK Sözleşmeli (KİT)",
+    "eslesmeAnahtarlari": ["kit", "399", "dhmİ", "dhmi", "teiaş", "teİaş", "eüaş", "tmo", "tcdd", "çaykur", "eti maden", "botaş", "tpao", "ptt"],
+    "netMaasMin": 66500,
+    "netMaasMax": 78000,
+    "ortalamaNetMaas": 71000,
+    "gunlukGorevler": [
+      "DHMİ, TEİAŞ, EÜAŞ, TMO, TCDD, ÇAYKUR gibi kamu iktisadi teşebbüslerinde tesis ve saha destek hizmetleri",
+      "Depo, arşiv, evrak, misafirhane, santral ve genel idari destek işleri",
+      "Vardiya ve nöbet gerektiren kritik tesislerde (havalimanı, trafo, silo, gar) operasyon desteği"
+    ],
+    "avantajlar": [
+      "Ortaöğretim düzeyindeki EN YÜKSEK gelir paketlerinden biridir (DHMİ havacılık tazminatı, vardiya, fazla mesai, kuruma göre prim/sosyal imkanlar)",
+      "Birçok KİT’te lojman, servis, yemekhane ve güçlü sosyal tesis imkanı bulunur",
+      "Hizmet/destek personeli olunsa bile kurum içi düzen ve iş kalitesi çoğu bakanlığa göre yüksektir"
+    ],
+    "zorluklar": [
+      "Yüksek maaş nedeniyle merkezi atama puanları yüksektir (özellikle DHMİ ve batı illeri)",
+      "Kurumdan kuruma tayin ve nakil kuralları farklılık gösterebilir; doğu/taşra görev süresi olabilir",
+      "7247 (tehlikeli iş) veya 7248 (24 saat vardiya) şartları sık aranır"
+    ],
+    "tayinNakilHakki": "KİT kurum içi yer değiştirme yönetmeliğine tabidir; genellikle 2–5 yıl hizmet sonrası bölge değiştirme hakkı verilir. Diğer kamu kurumlarına geçiş muvafakate bağlıdır.",
+    "yukselmeImkani": "Kurum içi GYS ile Memur, Gişe/Hareket Memuru, Şef gibi daha yüksek ücretli 399 pozisyonlarına geçiş imkanı vardır.",
+    "calismaDuzeni": "Gündüz mesai veya 8/12 saatlik vardiya düzeni (gece/hafta sonu vardiyalarında ek ödeme/izin doğar).",
+    "kpss8190Notu": "81,90 P94 için doğu/güneydoğu taşra illerindeki 7247/7248/6262 şartlı TMO, TEİAŞ, EÜAŞ ve ÇAYKUR kadroları altın değerindedir!",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi baz maaş + KİT ortalama tavan/ek ödeme bandıdır; DHMİ gibi havacılık tazminatlı kurumlarda üst sınır aşılabilir."
+  },
+  {
+    "id": "sofor-kamu",
+    "ad": "Şoför (4/A, 4/B ve 399 KİT — Kod 6506)",
+    "statu": "GİH / 4/B / 399 KHK (Sürücü Belgeli)",
+    "eslesmeAnahtarlari": ["şoför", "sofor", "sürücü", "6506"],
+    "netMaasMin": 63600,
+    "netMaasMax": 74000,
+    "ortalamaNetMaas": 67500,
+    "gunlukGorevler": [
+      "Kurum personeli, yönetici, ekipman veya resmi evrak ulaşımını güvenli şekilde sağlamak",
+      "Hizmet aracının günlük yakıt, yağ, lastik, temizlik ve periyodik bakım takibini yapmak",
+      "Görevlendirme emri (sevk kağıdı) doğrultusunda şehir içi ve şehir dışı saha görevlerine çıkmak"
+    ],
+    "avantajlar": [
+      "Düz 2001 kadrolarına göre ehliyet (6506) filtresi başvuran sayısını azalttığı için taban puanları 2–5 puan daha düşüktür!",
+      "Hizmetli/temizlik kadrolarına kıyasla daha yüksek maaş ve prestij (GİH/399 statüsü)",
+      "Şehir dışı görevlendirmelerde harcırah (yolluk) ve fazla mesai imkanı"
+    ],
+    "zorluklar": [
+      "Trafik sorumluluğu ve araç arıza/kaza stresine dikkat gerekir",
+      "Üst düzey makam şoförlüğünde esnek/uzun mesai saatleri olabilir",
+      "KPSS-2026/2’de 24 Aralık 2026 itibarıyla ehliyetiniz yoksa BAŞVURAMAZSINIZ!"
+    ],
+    "tayinNakilHakki": "4/A’da genel nakil hükümleri; 4/B’de 3+1; 399 KİT’te kurum içi tayin yönetmeliği geçerlidir.",
+    "yukselmeImkani": "GYS ile Memur, Ayniyat/Ambar Memuru veya İdari Şef kadrolarına geçilebilir; C/D/CE/SRC alarak alternatif kamu kadroları genişler.",
+    "calismaDuzeni": "Hafta içi gündüz veya saha/vardiya nöbet usulü; bazı kurumlarda nöbetli havuz sistemi uygulanır.",
+    "kpss8190Notu": "Ocak 2027’de Nüfus’tan Geçici Sürücü Belgenizi aldığınız gün 6506 kodunu aktif edin — 81,90 P94 puanıyla atanma ihtimaliniz ciddi oranda sıçrayacaktır!",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi GİH/4/B (~63.600 TL) ile 399 KİT (~74.000 TL) şoför yaklaşık net maaş bandıdır."
+  },
+  {
+    "id": "memur-vhki",
+    "ad": "Memur / Büro Personeli / VHKİ",
+    "statu": "Genel İdari Hizmetler (GİH) veya 4/B Büro",
+    "eslesmeAnahtarlari": ["memur", "vhki", "veri hazırlama", "büro personeli", "buro", "sekreter", "ambar", "arşiv", "veznedar", "tahsilat"],
+    "netMaasMin": 62000,
+    "netMaasMax": 66500,
+    "ortalamaNetMaas": 64000,
+    "gunlukGorevler": [
+      "EBYS / resmi yazışma, evrak kayıt, dosyalama ve arşiv işlemlerini yürütmek",
+      "Vatandaş başvurularını almak, bilgisayar ortamında veri girişi ve kontrol yapmak",
+      "Personel özlük, muhasebe, satın alma veya taşınır kayıt işlemlerine destek olmak"
+    ],
+    "avantajlar": [
+      "Masa başı, temiz ve iklimlendirilmiş ofis çalışma ortamı",
+      "Çok düzenli mesai saatleri (08:00–17:00, hafta sonu ve resmi tatiller boş)",
+      "Fiziksel yıpranma yok; akşamları ve hafta sonları KPSS/üniversite/AÖF çalışmak için ideal"
+    ],
+    "zorluklar": [
+      "Ortaöğretim düz 2001 memurluk kadroları çok az açılır ve genellikle 87–91+ puanlarla kapatır",
+      "VHKİ için çoğunlukla 6225 (MEB onaylı Bilgisayar İşletmenliği) sertifikası istenir",
+      "Yoğun vatandaş trafiği olan birimlerde zihinsel yorgunluk olabilir"
+    ],
+    "tayinNakilHakki": "4/A’da adaylık sonrası kurum içi ve eş/sağlık nakli; 4/B’de 3+1 kadro sonrası tayin hakkı vardır.",
+    "yukselmeImkani": "Kariyer gelişimi için en açık unvandır: Şef, Şube Müdürü (lisans sonrası), Mali Hizmetler vb. kadrolara geçiş kolaydır.",
+    "calismaDuzeni": "Hafta içi 08:00–17:00 sabit mesai.",
+    "kpss8190Notu": "Merkezi atamada 81,90 ile düz memurluk gelmesi zordur (sadece ilk 1–2 hayal tercihi yapılabilir); ancak 6225 sertifikası alıp Kariyer Kapısı 4/B Büro Personeli ilanlarını takip etmek şansı artırır.",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi yeni başlayan bekar GİH memur / VHKİ yaklaşık net maaş bandıdır."
+  },
+  {
+    "id": "koruma-guvenlik",
+    "ad": "Koruma ve Güvenlik Görevlisi (5188)",
+    "statu": "657 4/B Sözleşmeli veya 399 KİT",
+    "eslesmeAnahtarlari": ["koruma ve güvenlik", "güvenlik görevlisi", "6551", "5188"],
+    "netMaasMin": 63500,
+    "netMaasMax": 69000,
+    "ortalamaNetMaas": 66000,
+    "gunlukGorevler": [
+      "Kamu binası, kampüs, hastane veya tesis giriş-çıkış kontrollerini ve X-Ray/kimlik denetimini sağlamak",
+      "CCTV kamera odası takibi ve belirli aralıklarla devriye görevini yürütmek",
+      "Acil durumlarda kolluk kuvvetleri ve kurum yönetimiyle koordinasyon kurmak"
+    ],
+    "avantajlar": [
+      "5188 Özel Güvenlik Kartı (6551) şartı nedeniyle düz 2001 kadrolarına kıyasla taban puanlar 4–8 puan daha düşer!",
+      "Yıl boyunca üniversiteler ve bakanlıklarca çok yüksek kontenjanlı 4/B alımlar açılır",
+      "Vardiyalı çalışmada (ör. 12/36 veya 24/48) boş gün sayısı fazladır"
+    ],
+    "zorluklar": [
+      "Geçerli Silahlı/Silahsız Özel Güvenlik Kimlik Kartı ve boy/yaş şartı zorunludur",
+      "Gece nöbeti ve bayram/hafta sonu vardiyaları uyku düzenini etkileyebilir",
+      "Vatandaşla yüz yüze kriz yönetimi gerektirebilir"
+    ],
+    "tayinNakilHakki": "4/B sözleşmelide 3+1 kuralı geçerlidir; 399 KİT kurum içi nakil yönetmeliği uygulanır.",
+    "yukselmeImkani": "Güvenlik Amiri/Vardiya Amiri görevlendirmeleri ve 4/A kadroya geçiş sonrası GYS imkanı.",
+    "calismaDuzeni": "Genellikle 12 saat çalış–36 saat dinlen veya 8 saatlik üçlü vardiya düzeni.",
+    "kpss8190Notu": "Eğer ileride 5188 özel güvenlik kartı da alırsanız 81,90 P94 puanı sizi neredeyse Türkiye’nin her ilinde çok yüksek atanma bandına taşır.",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi yeni başlayan bekar koruma ve güvenlik görevlisi yaklaşık net maaş bandıdır."
+  },
+  {
+    "id": "zabita-belediye",
+    "ad": "Belediye Zabıta / İtfaiye Memuru",
+    "statu": "657 4/A Mahalli İdareler Memuru (SDS Dahil)",
+    "eslesmeAnahtarlari": ["zabıta", "itfaiye", "belediye"],
+    "netMaasMin": 65000,
+    "netMaasMax": 78000,
+    "ortalamaNetMaas": 71500,
+    "gunlukGorevler": [
+      "Zabıta: Semt pazarı, iş yeri ruhsat, fiyat etiketi, kaldırım işgali ve belediye yönetmelik denetimi yapmak",
+      "İtfaiye: Yangın söndürme, kurtarma, trafik kazası müdahalesi ve afet destek görevlerini yürütmek",
+      "Vatandaş şikayetlerini yerinde inceleyip tutanak düzenlemek"
+    ],
+    "avantajlar": [
+      "Taban maaşa ek olarak maktu fazla çalışma ücreti + Belediyeden Belediyeye Sosyal Denge Sözleşmesi (SDS) ile yüksek toplam gelir!",
+      "4/A daimi memur statüsü",
+      "Sürücü belgesi + yaş (30 yaş altı) + boy/kilo şartları rekabeti daralttığı için 70–80 puan bandında bile fırsat doğar"
+    ],
+    "zorluklar": [
+      "Genellikle sözlü ve uygulamalı (parkur/sürüş) mülakat içerir",
+      "Sahada hava şartlarına ve vatandaş tartışmalarına açık çalışma",
+      "Belediyeler arası tayin (nakil) genellikle zordur ve karşılıklı muvafakat gerektirir"
+    ],
+    "tayinNakilHakki": "Belediye kadroları özerk olduğundan il dışına tayin almak bakanlıklara göre daha zordur; muvafakatle geçiş yapılabilir.",
+    "yukselmeImkani": "Zabıta Komiseri / Amiri / Müdürü; İtfaiye Çavuşu / Amiri kadrolarına yükselme imkanı.",
+    "calismaDuzeni": "Zabıta: gündüz/vardiya ve hafta sonu nöbet; İtfaiye: genelde 24 saat görev – 48 saat istirahat.",
+    "kpss8190Notu": "B ehliyetinizi Ocak 2027’de aldığınızda büyükşehir ve ilçe belediyelerinin zabıta/itfaiye ilanlarında 81,90 P94 sizi mülakat sıralamasında en ön sıralara taşır!",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi baz maaş + maktu mesai + ortalama belediye SDS katkısıdır (belediyeye göre değişir)."
+  },
+  {
+    "id": "teknisyen-meslek",
+    "ad": "Teknisyen (THS — Meslek Lisesi Referans)",
+    "statu": "657 4/A / 4/B / 399 KİT — Teknik Hizmetler Sınıfı",
+    "eslesmeAnahtarlari": ["teknisyen"],
+    "netMaasMin": 65500,
+    "netMaasMax": 72500,
+    "ortalamaNetMaas": 68500,
+    "gunlukGorevler": [
+      "Elektrik, elektronik, makine, inşaat, sıhhi tesisat veya bilişim sistemlerinin bakım ve onarımını yapmak",
+      "Kurumun teknik altyapısını kontrol etmek ve arızalara müdahale etmek"
+    ],
+    "avantajlar": [
+      "Teknik Hizmetler Sınıfı (THS) tazminatı nedeniyle düz memurluktan daha yüksek net maaş",
+      "Meslek lisesi alan kodu (2011, 2023 vb.) nedeniyle çok düşük rekabet"
+    ],
+    "zorluklar": [
+      "Genel ortaöğretim / Açık Lise (2001) mezunları bu kadrolara başvuramaz (özel 2xxx meslek kodu gerekir)",
+      "Saha ve arıza şartlarında çalışma gerektirebilir"
+    ],
+    "tayinNakilHakki": "4/A’da genel nakil hükümleri; 4/B’de 3+1 kuralı geçerlidir.",
+    "yukselmeImkani": "Tekniker (önlisans sonrası) ve Mühendis (lisans sonrası) kadrolarına yükselme imkanı.",
+    "calismaDuzeni": "Gündüz mesai veya arıza nöbet/vardiya sistemi.",
+    "kpss8190Notu": "Bilgi amaçlı eklenmiştir: 2001 kodlu Açık Lise profilinizle teknisyen kadroları puan yakma korumasıyla otomatik olarak elenir.",
+    "kaynakNotu": "2026 Temmuz–Aralık dönemi yeni başlayan bekar teknisyen yaklaşık net maaş bandıdır."
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "tarih": "2026-12-20",
+  "saat": "17:01",
+  "toplamAktifIlan": 36,
+  "ortaogretimIlanSayisi": 16,
+  "mulakatsizSayisi": 4,
+  "ehliyetliSayisi": 2,
+  "yeniIlanSayisi": 0,
+  "oncelikliIller": [],
+  "oncelikliIlIlanSayisi": 0,
+  "enCokKontenjanliKurumlar": [
+    {
+      "baslik": "EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 273,
+      "sonTarih": "2026-12-24",
+      "sehir": "İzmir"
+    },
+    {
+      "baslik": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 128,
+      "sonTarih": "2026-12-20",
+      "sehir": "Ankara"
+    },
+    {
+      "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 76,
+      "sonTarih": "2026-12-28",
+      "sehir": "Ankara"
+    },
+    {
+      "baslik": "PAMUKKALE ÜNİVERSİTESİ 24 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 24,
+      "sonTarih": "2026-12-24",
+      "sehir": "Denizli"
+    },
+    {
+      "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 20,
+      "sonTarih": "2026-12-29",
+      "sehir": "Ankara"
+    }
+  ],
+  "bulgular": [
+    "Bugün 36 aktif kamu ilanı tarandı; bunların 16 tanesi ortaöğretim/karma düzeyinde.",
+    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 4.",
+    "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 2 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
+    "En yüksek kontenjanlı aktif ilan: EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK (273 kişi)."
+  ]
+}
