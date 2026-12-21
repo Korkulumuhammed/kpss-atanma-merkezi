@@ -1237,50 +1237,6 @@
     "ornekVeri": false
   },
   {
-    "id": "kamuilan-tar-m-ve-orman-bakanl-128-s-zle-meli-personel-al",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 128 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "https://www.tarimorman.gov.tr/",
-    "yayinTarihi": "2026-12-14",
-    "sonBasvuruTarihi": "2026-12-20",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "KPSSP94",
-    "minPuan": null,
-    "mulakatDurumu": "belirsiz",
-    "kontenjan": 128,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "5) Yerleştirme işlemlerinde, ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. Belirtilen süre içinde Kariyer Kapısı haricinde şahsen, posta yoluyla vb.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Mezuniyet Belgesi / Diploma (e-Devlet)",
-        "Adli Sicil Kaydı (e-Devlet)",
-        "Askerlik Durum Belgesi",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "SGK Tescil ve Hizmet Dökümü"
-      ],
-      "ozelSartlar": [
-        "Bahsi geçen Kanun ve Esaslarda belirtilen şartların herhangi birini taşımayan adaylar yerleştirilmeleri yapılmış dahi olsa atanamazlar.",
-        "5) Yerleştirme işlemlerinde, ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır.",
-        "2) Sözleşmeli personel pozisyonlarına başvuru yapan adayların, KPSS puanları ve başvuru için gerekli 2 belgelerinin uygunluğu değerlendirilecektir.",
-        "III- YERLEŞTİRME VE ATAMA : A) Yerleştirme: Asil ve yedek adayların tespiti, istenilen nitelikleri sağlayan adaylar arasından; 1) Yerleştirme işlemi adayların KPSS puan üstünlüğü esasına göre Kariyer Kapısı sistemi tarafından gerçekleştirilecektir.",
-        "2) KPSS puanları eşit olan adayların bulunması halinde; diploma tarihi itibariyle önce mezun olmuş olana, bunun aynı olması halinde yaşı büyük olana öncelik tanınır."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
     "id": "kamuilan-t-rk-i-birli-i-ve-koordinasyon-ajans-ba-kanl-20-",
     "baslik": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI20 ALAN UZMANI ALACAK",
     "kurum": "Kamu Kurumu (SBB Kamu İlan)",
