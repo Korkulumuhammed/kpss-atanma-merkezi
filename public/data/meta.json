@@ -1,14 +1,13 @@
 {
-  "sonTarama": "2026-12-22T09:57:19.408Z",
-  "durum": "mevcut_korundu",
+  "sonTarama": "2026-12-22T13:43:45.332Z",
+  "durum": "canli_guncel",
   "kaynaklar": [
     {
       "id": "osym",
       "ad": "ÖSYM Duyurular",
-      "durum": "hata",
-      "bulunan": 0,
-      "url": "https://www.osym.gov.tr",
-      "hataMesaji": "fetch failed"
+      "durum": "basarili",
+      "bulunan": 1,
+      "url": "https://www.osym.gov.tr"
     },
     {
       "id": "kamuilan",
