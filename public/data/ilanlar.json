@@ -986,48 +986,6 @@
     "ornekVeri": false
   },
   {
-    "id": "kamuilan-t-rk-i-birli-i-ve-koordinasyon-ajans-ba-kanl-20-",
-    "baslik": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI20 ALAN UZMANI ALACAK",
-    "kurum": "Kamu Kurumu (SBB Kamu İlan)",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-14",
-    "sonBasvuruTarihi": "2026-12-23",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "lisans",
-    "puanTuru": "KPSS",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": null,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [],
-    "ozet": "Kamu Personel Seçme Sınavı (KPSS) puanı aranmayacaktır. YDS/e-YDS sonuçlarının geçerlilik süresi son başvuru tarihi itibarıyla beş yıldır.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Mezuniyet Belgesi / Diploma (e-Devlet)",
-        "Adli Sicil Kaydı (e-Devlet)",
-        "Askerlik Durum Belgesi",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "SGK Tescil ve Hizmet Dökümü"
-      ],
-      "ozelSartlar": [
-        "Kamu Personel Seçme Sınavı (KPSS) puanı aranmayacaktır.",
-        "657 sayılı Kanunun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartları taşımak.",
-        "Askerlik şartı, Mavi Kart kapsamında başvuran adaylar için aranmaz.",
-        "Son ön başvuru tarihi itibarıyla başvurulan pozisyon grubu için belirtilen en az dört yıllık lisans öğrenimi, mesleki tecrübe ve yabancı dil şartlarını taşımak.",
-        "Yurt dışındaki yükseköğretim kurumlarının ilgili programlarından mezun olanlardan denklik şartını sağlayanlar da başvurabilir."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
     "id": "kamuilan-marmara-niversitesi-3-s-zle-meli-personel-alacak",
     "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK",
     "kurum": "MARMARA ÜNİVERSİTESİ",
