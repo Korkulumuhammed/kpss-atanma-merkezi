@@ -1,5 +1,5 @@
 {
-  "sonTarama": "2026-12-25T13:22:40.441Z",
+  "sonTarama": "2026-12-25T18:32:11.409Z",
   "durum": "mevcut_korundu",
   "kaynaklar": [
     {
@@ -20,9 +20,10 @@
     {
       "id": "kariyerkapisi",
       "ad": "Kariyer Kapısı",
-      "durum": "basarili",
+      "durum": "hata",
       "bulunan": 0,
-      "url": "https://kariyerkapisi.gov.tr/isealim"
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "hataMesaji": "fetch failed"
     },
     {
       "id": "ilangov",
