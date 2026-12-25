@@ -353,103 +353,6 @@
     "ornekVeri": false
   },
   {
-    "id": "osym-kpss-2026-2",
-    "baslik": "KPSS-2026/2 Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Merkezi Yerleştirme",
-    "kurum": "ÖSYM (Merkezi Yerleştirme)",
-    "kaynak": "osym",
-    "kaynakAdi": "ÖSYM",
-    "basvuruUrl": "https://ais.osym.gov.tr",
-    "ilanUrl": "https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar",
-    "yayinTarihi": "2026-12-17",
-    "sonBasvuruTarihi": "2026-12-24",
-    "sehirler": [
-      "Türkiye Geneli"
-    ],
-    "egitimDuzeyi": "ortaogretim",
-    "puanTuru": "KPSSP94",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatsiz",
-    "kontenjan": null,
-    "istihdamTipi": "Merkezi Atama (ÖSYM)",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "2026 yılının son merkezi atama dönemi. Tercihler 17-24 Aralık 2026 tarihleri arasında ÖSYM AİS üzerinden alınmaktadır. Ortaöğretim adayları Tablo-1 üzerinden en fazla 30 tercih yapabilir.",
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-ankara-y-ld-r-m-beyaz-t-niversitesi-15-s-zle-mel",
-    "baslik": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://ais.osym.gov.tr",
-    "ilanUrl": "https://ais.osym.gov.tr",
-    "yayinTarihi": "2026-12-17",
-    "sonBasvuruTarihi": "2026-12-24",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "ortaogretim",
-    "puanTuru": "KPSS",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": 15,
-    "istihdamTipi": "Merkezi Atama (ÖSYM)",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "Tercih işlemleri, https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin- kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar göre, ÖSYM’nin https://ais.osym.gov.tr internet adresinden, T.C. Yerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın doğrudan KPSS puan sıralamasına göre en yüksek puanlı adaydan başlamak suretiyle...",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Şahsen veya Posta ile Başvuru",
-      "gerekliBelgeler": [],
-      "ozelSartlar": [
-        "Tercih işlemleri, https://osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin- kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-tercih-kilavuzu-ve-tablolar göre, ÖSYM’nin https://ais.osym.gov.tr internet adresinden, T.C.",
-        "Yerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın doğrudan KPSS puan sıralamasına göre en yüksek puanlı adaydan başlamak suretiyle gerçekleştirilecektir."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-ege-niversitesi-273-s-zle-meli-personel-alacak",
-    "baslik": "EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "EGE ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://ais.osym.gov.tr",
-    "ilanUrl": "https://ais.osym.gov.tr",
-    "yayinTarihi": "2026-12-17",
-    "sonBasvuruTarihi": "2026-12-24",
-    "sehirler": [
-      "İzmir"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "KPSS",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatsiz",
-    "kontenjan": 273,
-    "istihdamTipi": "Merkezi Atama (ÖSYM)",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "KPSS - 2026/2 Sözleşmeli Personel Merkezi Yerleştirme Duyurusu Üniversitemizin sözleşmeli personel pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından merkezi yerleştirme yapılacaktır. Yerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın, ilgili KPSS puanı ve tercih kılavuzunda belirtilen...",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Şahsen veya Posta ile Başvuru",
-      "gerekliBelgeler": [],
-      "ozelSartlar": [
-        "KPSS - 2026/2 Sözleşmeli Personel Merkezi Yerleştirme Duyurusu Üniversitemizin sözleşmeli personel pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından merkezi yerleştirme yapılacaktır.",
-        "Tercih işlemleri, KPSS - 2026/2 Tercih Kılavuzu kuralların a göre ÖSYM’nin https://ais.osym.gov.tr adresinden T.C.",
-        "Yerleştirme işlemleri, yazılı veya sözlü sınav yapılmaksızın, ilgili KPSS puanı ve tercih kılavuzunda belirtilen yerleştirme esaslarına göre gerçekleştirilecektir .",
-        "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Tercih Kılavuzu ve Tablolar Adayların tercih işle mlerinden önce ÖSYM tarafından yayımlanan KPSS - 2026/2 Tercih Kılavuzunu dikkatle incelemeleri önemle duyurulur ."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
     "id": "kamuilan-sa-l-k-bakanl-9-s-zle-meli-bili-im-personeli-ala",
     "baslik": "SAĞLIK BAKANLIĞI 9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
     "kurum": "SAĞLIK BAKANLIĞI",
@@ -481,49 +384,6 @@
         "KPSSP3 puanı olmayan veya belge ibraz etmeyen adayın KPSSP3 puanı 70 (yetmiş), İngilizce dilinde yabancı dil puanı olmayan veya belge ibraz etmeyen adayın yabancı dil puanı 0 (sıfır) olarak değerlendirilecektir.",
         "Mülakat sonucunda oluşacak başarı sırasına göre sözleşmeli bilişim personeli istihdam edilecektir."
       ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-pamukkale-niversitesi-24-s-zle-meli-personel-ala",
-    "baslik": "PAMUKKALE ÜNİVERSİTESİ 24 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "PAMUKKALE ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kamuilan.sbb.gov.tr/",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-17",
-    "sonBasvuruTarihi": "2026-12-24",
-    "sehirler": [
-      "Denizli"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "KPSS",
-    "minPuan": null,
-    "mulakatDurumu": "belirsiz",
-    "kontenjan": 24,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001",
-      "6506",
-      "6551"
-    ],
-    "ozet": "PAMUKKALE ÜNİVERSİTESİ 24 SÖZLEŞMELİ PERSONEL ALACAK (2026-12-17 – 2026-12-24). Kadro ve başvuru şartları için resmi duyuru ekranını kontrol edin.",
-    "detayAnaliz": {
-      "kadroDagilimi": [
-        "538 × MEMUR",
-        "276 × MEMUR",
-        "169 × MEMUR",
-        "172 × MEMUR",
-        "287 × MEMUR",
-        "333 × MEMUR",
-        "334 × MEMUR",
-        "331 × MEMUR"
-      ],
-      "basvuruSekli": "Resmi Portal / Duyuru Sayfası",
-      "gerekliBelgeler": [],
-      "ozelSartlar": [],
       "analizTarihi": "2026-12-20"
     },
     "ornekVeri": false
@@ -949,38 +809,6 @@
       "ozelSartlar": [
         "7 2.b.(1) Genel Başvuru Şartları 7 2.b.(2) Sağlık ile İlgili Şartlar 9 2.b.(3) Özel Şartlar 9 2.c Başvuru Nasıl ve Ne Zaman Yapılır?"
       ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-i-i-leri-bakanl-s-re-uzat-m-ilan-",
-    "baslik": "İÇİŞLERİ BAKANLIĞISÜRE UZATIM İLANI",
-    "kurum": "Kamu Kurumu (SBB Kamu İlan)",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kamuilan.sbb.gov.tr/",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-14",
-    "sonBasvuruTarihi": "2026-12-24",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "diger",
-    "minPuan": null,
-    "mulakatDurumu": "belirsiz",
-    "kontenjan": null,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "İÇİŞLERİ BAKANLIĞISÜRE UZATIM İLANI (2026-12-14 – 2026-12-24). Kadro ve başvuru şartları için resmi duyuru ekranını kontrol edin.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Resmi Portal / Duyuru Sayfası",
-      "gerekliBelgeler": [],
-      "ozelSartlar": [],
       "analizTarihi": "2026-12-20"
     },
     "ornekVeri": false

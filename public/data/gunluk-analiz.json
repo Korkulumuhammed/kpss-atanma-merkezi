@@ -1,31 +1,19 @@
 {
-  "tarih": "2026-12-24",
-  "saat": "18:30",
-  "toplamAktifIlan": 28,
-  "ortaogretimIlanSayisi": 15,
-  "mulakatsizSayisi": 4,
-  "ehliyetliSayisi": 2,
+  "tarih": "2026-12-25",
+  "saat": "01:10",
+  "toplamAktifIlan": 23,
+  "ortaogretimIlanSayisi": 10,
+  "mulakatsizSayisi": 2,
+  "ehliyetliSayisi": 1,
   "yeniIlanSayisi": 0,
   "oncelikliIller": [],
   "oncelikliIlIlanSayisi": 0,
   "enCokKontenjanliKurumlar": [
     {
-      "baslik": "EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 273,
-      "sonTarih": "2026-12-24",
-      "sehir": "İzmir"
-    },
-    {
       "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK",
       "kontenjan": 76,
       "sonTarih": "2026-12-28",
       "sehir": "Ankara"
-    },
-    {
-      "baslik": "PAMUKKALE ÜNİVERSİTESİ 24 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 24,
-      "sonTarih": "2026-12-24",
-      "sehir": "Denizli"
     },
     {
       "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -34,16 +22,28 @@
       "sehir": "Ankara"
     },
     {
-      "baslik": "ANKARA YILDIRIM BEYAZIT ÜNİVERSİTESİ 15 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 15,
-      "sonTarih": "2026-12-24",
-      "sehir": "Ankara"
+      "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 5,
+      "sonTarih": "2026-12-28",
+      "sehir": "Erzurum"
+    },
+    {
+      "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 3,
+      "sonTarih": "2026-12-25",
+      "sehir": "İstanbul"
+    },
+    {
+      "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 2,
+      "sonTarih": "2027-01-20",
+      "sehir": "Gaziantep, Adıyaman, Kilis"
     }
   ],
   "bulgular": [
-    "Bugün 28 aktif kamu ilanı tarandı; bunların 15 tanesi ortaöğretim/karma düzeyinde.",
-    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 4.",
-    "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 2 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
-    "En yüksek kontenjanlı aktif ilan: EGE ÜNİVERSİTESİ 273 SÖZLEŞMELİ PERSONEL ALACAK (273 kişi)."
+    "Bugün 23 aktif kamu ilanı tarandı; bunların 10 tanesi ortaöğretim/karma düzeyinde.",
+    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 2.",
+    "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 1 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
+    "En yüksek kontenjanlı aktif ilan: ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK (76 kişi)."
   ]
 }
