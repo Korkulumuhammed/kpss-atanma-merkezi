@@ -1,12 +1,12 @@
 {
-  "sonTarama": "2026-12-25T10:02:02.434Z",
-  "durum": "canli_guncel",
+  "sonTarama": "2026-12-25T13:22:40.441Z",
+  "durum": "mevcut_korundu",
   "kaynaklar": [
     {
       "id": "osym",
       "ad": "ÖSYM Duyurular",
       "durum": "basarili",
-      "bulunan": 1,
+      "bulunan": 0,
       "url": "https://www.osym.gov.tr"
     },
     {
