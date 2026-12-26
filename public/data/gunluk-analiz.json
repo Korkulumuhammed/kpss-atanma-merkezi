@@ -1,10 +1,10 @@
 {
-  "tarih": "2026-12-25",
-  "saat": "18:32",
-  "toplamAktifIlan": 23,
-  "ortaogretimIlanSayisi": 10,
+  "tarih": "2026-12-26",
+  "saat": "00:59",
+  "toplamAktifIlan": 20,
+  "ortaogretimIlanSayisi": 8,
   "mulakatsizSayisi": 2,
-  "ehliyetliSayisi": 1,
+  "ehliyetliSayisi": 0,
   "yeniIlanSayisi": 0,
   "oncelikliIller": [],
   "oncelikliIlIlanSayisi": 0,
@@ -28,22 +28,22 @@
       "sehir": "Erzurum"
     },
     {
-      "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 3,
-      "sonTarih": "2026-12-25",
-      "sehir": "İstanbul"
-    },
-    {
       "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK",
       "kontenjan": 2,
       "sonTarih": "2027-01-20",
       "sehir": "Gaziantep, Adıyaman, Kilis"
+    },
+    {
+      "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK",
+      "kontenjan": 2,
+      "sonTarih": "2026-12-29",
+      "sehir": "Mardin"
     }
   ],
   "bulgular": [
-    "Bugün 23 aktif kamu ilanı tarandı; bunların 10 tanesi ortaöğretim/karma düzeyinde.",
+    "Bugün 20 aktif kamu ilanı tarandı; bunların 8 tanesi ortaöğretim/karma düzeyinde.",
     "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 2.",
-    "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 1 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
+    "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 0 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
     "En yüksek kontenjanlı aktif ilan: ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK (76 kişi)."
   ]
 }

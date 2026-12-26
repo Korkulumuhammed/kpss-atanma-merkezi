@@ -587,55 +587,6 @@
     "ornekVeri": false
   },
   {
-    "id": "kamuilan-siber-g-venlik-ba-kanl-s-zle-meli-4-b-personel-a",
-    "baslik": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI",
-    "kurum": "SİBER GÜVENLİK BAŞKANLIĞISÖZLEŞMELİ (4/B)",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kamuilan.sbb.gov.tr/",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-14",
-    "sonBasvuruTarihi": "2026-12-25",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "KPSSP94",
-    "minPuan": 60,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": 2,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001",
-      "6506",
-      "6262",
-      "7248"
-    ],
-    "ozet": "Grup Koruma ve Güvenlik Görevlisi 2026 P93 60 15 - II. 3) Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
-    "detayAnaliz": {
-      "kadroDagilimi": [
-        "1 × Teknisyen",
-        "2 × Koruma ve Güvenlik Görevlisi",
-        "2 × Destek Personeli"
-      ],
-      "basvuruSekli": "Resmi Portal / Duyuru Sayfası",
-      "gerekliBelgeler": [
-        "Özel Güvenlik Kimlik Kartı (5188)",
-        "Sağlık Kurulu / Durum Raporu"
-      ],
-      "yasSarti": "18 yaşını tamamlamış olmak",
-      "ozelSartlar": [
-        "A- Genel Şartlar 1) Türkiye Cumhuriyeti vatandaşı olmak.",
-        "2) 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak.",
-        "5) 2026 yılı Kamu Personeli Seçme Sınavına girmiş ve başvuru yaptığı pozisyon için ilgili puan türünde belirlenen asgari puanı almış olmak.",
-        "6) Tercih edilen pozisyon için özel şartlar başlığı altında aranan nitelikleri taşımak.",
-        "8) Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1'inci maddesinin dördüncü fıkrasında belirtilen şartları taşıyor olmak."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
     "id": "kamuilan-atat-rk-niversitesi-5-s-zle-meli-personel-alacak",
     "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK",
     "kurum": "ATATÜRK ÜNİVERSİTESİ",
@@ -808,81 +759,6 @@
       ],
       "ozelSartlar": [
         "7 2.b.(1) Genel Başvuru Şartları 7 2.b.(2) Sağlık ile İlgili Şartlar 9 2.b.(3) Özel Şartlar 9 2.c Başvuru Nasıl ve Ne Zaman Yapılır?"
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-marmara-niversitesi-3-s-zle-meli-personel-alacak",
-    "baslik": "MARMARA ÜNİVERSİTESİ 3 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "MARMARA ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kamuilan.sbb.gov.tr/",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-11",
-    "sonBasvuruTarihi": "2026-12-25",
-    "sehirler": [
-      "İstanbul"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "diger",
-    "minPuan": null,
-    "mulakatDurumu": "belirsiz",
-    "kontenjan": 3,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "Marmara Üniversitesi Rektörlüğünden: SÖZLEŞMELİ PERSONEL ALIM İLANI 12897/1-1",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Resmi Portal / Duyuru Sayfası",
-      "gerekliBelgeler": [],
-      "ozelSartlar": [],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan--anakkale-onsekiz-mart-niversitesi-2-s-zle-meli-",
-    "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK",
-    "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "https://personel.comu.edu.tr/",
-    "yayinTarihi": "2026-12-11",
-    "sonBasvuruTarihi": "2026-12-25",
-    "sehirler": [
-      "Çanakkale"
-    ],
-    "egitimDuzeyi": "lisans",
-    "puanTuru": "KPSS",
-    "minPuan": 60,
-    "mulakatDurumu": "belirsiz",
-    "kontenjan": 2,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "7248"
-    ],
-    "ozet": "KADRO KPSS PUAN ÜNVANI AÇIKLAMA ARANAN NİTELİKLER ADEDİ TÜRÜ ● Psikoloji lisans program ından mezun olmak. BAŞVURU ŞEKLİ, YERİ VE ZAMANI Başvuru Tarihleri: 11.12.2026-25.12.2026 ➢ Başvurular, başlangıç tarihinde saat 09 .",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Mezuniyet Belgesi / Diploma (e-Devlet)",
-        "Askerlik Durum Belgesi",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "Sağlık Kurulu / Durum Raporu"
-      ],
-      "ozelSartlar": [
-        "KADRO KPSS PUAN ÜNVANI AÇIKLAMA ARANAN NİTELİKLER ADEDİ TÜRÜ ● Psikoloji lisans program ından mezun olmak.",
-        "KPSS P3 Psikolog 2 REKTÖRLÜK ●Görevini devamlı yapmasına engel olabilecek sağlık sorunu ve (LİSANS) benzeri engeli bulunmamak.",
-        "GENEL ŞARTLAR ➢ 657 Sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin (A) bendinde belirtilen şartları taşımak.",
-        "ÖZEL ŞARTLAR ➢ Tercih edilecek pozisyonun hizasında yer alan şartları taşıyor olması.",
-        "İlan süresi bitimi itibarıyla her bir pozisyon için KPSS puanı en yüksek adaydan başlanarak başvurular kontrol edilecek ve kontenjan dahilinde ASIL ve YEDEK listesi belirlenecektir."
       ],
       "analizTarihi": "2026-12-20"
     },
