@@ -161,47 +161,6 @@
     "ornekVeri": false
   },
   {
-    "id": "kamuilan-tar-m-ve-orman-bakanl-2-s-zle-meli-gemi-adam-ala",
-    "baslik": "TARIM VE ORMAN BAKANLIĞI 2 SÖZLEŞMELİ GEMİ ADAMI ALACAK",
-    "kurum": "TARIM VE ORMAN BAKANLIĞI",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "https://www.tarimorman.gov.tr/",
-    "yayinTarihi": "2026-12-21",
-    "sonBasvuruTarihi": "2026-12-27",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "diger",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": null,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "Belirtilen süre içinde Kariyer Kapısı haricinde şahsen, posta yoluyla vb.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Mezuniyet Belgesi / Diploma (e-Devlet)",
-        "Adli Sicil Kaydı (e-Devlet)",
-        "Askerlik Durum Belgesi",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "SGK Tescil ve Hizmet Dökümü"
-      ],
-      "ozelSartlar": [
-        "Bahsi geçen Kanun ve Esaslarda belirtilen şartların herhangi birini taşımayan adaylar yerleştirilmeleri yapılmış dahi olsa atanamazlar.",
-        "III- YERLEŞTİRME VE ATAMA : Asil ve yedek adayların tespiti, istenilen nitelikleri sağlayan ve uygulamalı sınavda başarılı olan adaylar arasından; 1) Uygulamalı sınav puan üstünlüğü esasına göre ilgili birimde kurulacak komisyon tarafından yapılacaktır."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
     "id": "kamuilan-n-kleer-d-zenleme-kurumu-7-veri-haz-rlama-ve-kon",
     "baslik": "NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
     "kurum": "NÜKLEER DÜZENLEME KURUMU",
@@ -383,44 +342,6 @@
       "ozelSartlar": [
         "KPSSP3 puanı olmayan veya belge ibraz etmeyen adayın KPSSP3 puanı 70 (yetmiş), İngilizce dilinde yabancı dil puanı olmayan veya belge ibraz etmeyen adayın yabancı dil puanı 0 (sıfır) olarak değerlendirilecektir.",
         "Mülakat sonucunda oluşacak başarı sırasına göre sözleşmeli bilişim personeli istihdam edilecektir."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-do-a-koruma-ve-milli-parklar-genel-m-d-rl-8-s-zl",
-    "baslik": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
-    "kurum": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kamuilan.sbb.gov.tr/",
-    "ilanUrl": "https://kamuilan.sbb.gov.tr/",
-    "yayinTarihi": "2026-12-17",
-    "sonBasvuruTarihi": "2026-12-27",
-    "sehirler": [
-      "Türkiye Geneli"
-    ],
-    "egitimDuzeyi": "lisans",
-    "puanTuru": "diger",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": null,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [],
-    "ozet": "BAŞVURU ŞARTLARI VE SINAVDA ARANACAK NİTELİKLER A-GENEL ŞARTLAR 1.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Resmi Portal / Duyuru Sayfası",
-      "gerekliBelgeler": [
-        "Askerlik Durum Belgesi",
-        "Mesleki Sertifika / Bilgisayar Belgesi"
-      ],
-      "ozelSartlar": [
-        "BAŞVURU ŞARTLARI VE SINAVDA ARANACAK NİTELİKLER A-GENEL ŞARTLAR 1.",
-        "657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde sayılan genel şartları haiz olmak, 2.",
-        "Tercih Sebebi Nitelikler • Certified Kubernetes Administrator (CKA), RHCE, RHCA veya dengi uluslararası geçerliliğe sahip sertifikalardan birine sahip olmak.",
-        "Tercih Sebebi Nitelikler • ISTQB Certified Tester (Foundation Level veya üzeri) sertifikasına sahip olmak."
       ],
       "analizTarihi": "2026-12-20"
     },
