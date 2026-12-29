@@ -1,31 +1,19 @@
 {
-  "tarih": "2026-12-28",
-  "saat": "22:11",
-  "toplamAktifIlan": 18,
-  "ortaogretimIlanSayisi": 7,
-  "mulakatsizSayisi": 2,
+  "tarih": "2026-12-29",
+  "saat": "06:34",
+  "toplamAktifIlan": 10,
+  "ortaogretimIlanSayisi": 4,
+  "mulakatsizSayisi": 1,
   "ehliyetliSayisi": 0,
   "yeniIlanSayisi": 0,
   "oncelikliIller": [],
   "oncelikliIlIlanSayisi": 0,
   "enCokKontenjanliKurumlar": [
     {
-      "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 76,
-      "sonTarih": "2026-12-28",
-      "sehir": "Ankara"
-    },
-    {
       "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK",
       "kontenjan": 20,
       "sonTarih": "2026-12-29",
       "sehir": "Ankara"
-    },
-    {
-      "baslik": "ATATÜRK ÜNİVERSİTESİ 5 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 5,
-      "sonTarih": "2026-12-28",
-      "sehir": "Erzurum"
     },
     {
       "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK",
@@ -41,9 +29,9 @@
     }
   ],
   "bulgular": [
-    "Bugün 18 aktif kamu ilanı tarandı; bunların 7 tanesi ortaöğretim/karma düzeyinde.",
-    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 2.",
+    "Bugün 10 aktif kamu ilanı tarandı; bunların 4 tanesi ortaöğretim/karma düzeyinde.",
+    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 1.",
     "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 0 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
-    "En yüksek kontenjanlı aktif ilan: ORMAN GENEL MÜDÜRLÜĞÜ 76 SÖZLEŞMELİ PERSONEL ALACAK (76 kişi)."
+    "En yüksek kontenjanlı aktif ilan: GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK (20 kişi)."
   ]
 }
