@@ -1,8 +1,8 @@
 {
-  "tarih": "2026-12-29",
-  "saat": "23:17",
-  "toplamAktifIlan": 10,
-  "ortaogretimIlanSayisi": 4,
+  "tarih": "2026-12-30",
+  "saat": "05:39",
+  "toplamAktifIlan": 6,
+  "ortaogretimIlanSayisi": 2,
   "mulakatsizSayisi": 1,
   "ehliyetliSayisi": 0,
   "yeniIlanSayisi": 0,
@@ -10,28 +10,16 @@
   "oncelikliIlIlanSayisi": 0,
   "enCokKontenjanliKurumlar": [
     {
-      "baslik": "GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 20,
-      "sonTarih": "2026-12-29",
-      "sehir": "Ankara"
-    },
-    {
       "baslik": "İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK",
       "kontenjan": 2,
       "sonTarih": "2027-01-20",
       "sehir": "Gaziantep, Adıyaman, Kilis"
-    },
-    {
-      "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ 2 SÖZLEŞMELİ PERSONEL ALACAK",
-      "kontenjan": 2,
-      "sonTarih": "2026-12-29",
-      "sehir": "Mardin"
     }
   ],
   "bulgular": [
-    "Bugün 10 aktif kamu ilanı tarandı; bunların 4 tanesi ortaöğretim/karma düzeyinde.",
+    "Bugün 6 aktif kamu ilanı tarandı; bunların 2 tanesi ortaöğretim/karma düzeyinde.",
     "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 1.",
     "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 0 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
-    "En yüksek kontenjanlı aktif ilan: GAZİ ÜNİVERSİTESİ 20 SÖZLEŞMELİ PERSONEL ALACAK (20 kişi)."
+    "En yüksek kontenjanlı aktif ilan: İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK (2 kişi)."
   ]
 }
