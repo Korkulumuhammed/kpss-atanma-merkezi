@@ -208,44 +208,5 @@
       "analizTarihi": "2026-12-20"
     },
     "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-hacettepe-niversitesi-3-s-zle-meli-bili-im-perso",
-    "baslik": "HACETTEPE ÜNİVERSİTESİ 3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
-    "kurum": "HACETTEPE ÜNİVERSİTESİ",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu",
-    "yayinTarihi": "2026-12-15",
-    "sonBasvuruTarihi": "2026-12-30",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "lisans",
-    "puanTuru": "diger",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatli",
-    "kontenjan": null,
-    "istihdamTipi": "4/B Sözleşmeli",
-    "gerekliKodlar": [],
-    "ozet": "Tercihen; • ISO27001 BGYS süreçlerinde aktif rol almak veya bilgi sahibi olmak.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Askerlik Durum Belgesi",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "SGK Tescil ve Hizmet Dökümü",
-        "Mesleki Sertifika / Bilgisayar Belgesi"
-      ],
-      "ozelSartlar": [
-        "Aranan şartlardan herhangi birini taşımadığı tespit edilen adayların başvurusu değerlendirmeye alınmayacaktır.",
-        "Bu sıralamaya göre son sırada aynı puana sahip birden fazla adayın bulunması halinde, bu adayların tamamı sınava kabul edilecektir.",
-        "SINAV KONULARI, YERİ VE TARİHİ Sınav soruları başvurduğu pozisyonun teknik ve özel şartlarında belirtilen tüm konuları kapsayacaktır."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
   }
 ]
