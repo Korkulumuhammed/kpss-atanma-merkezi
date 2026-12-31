@@ -88,6 +88,31 @@
     "ornekVeri": false
   },
   {
+    "id": "osym-kpss-2026-3-sa-l-k-bakanl-n-n-s-zle-meli-persone",
+    "baslik": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+    "kurum": "ÖSYM (Merkezi Yerleştirme)",
+    "kaynak": "osym",
+    "kaynakAdi": "ÖSYM",
+    "basvuruUrl": "https://ais.osym.gov.tr",
+    "ilanUrl": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+    "yayinTarihi": "2026-12-30",
+    "sonBasvuruTarihi": "2027-01-14",
+    "sehirler": [
+      "Türkiye Geneli"
+    ],
+    "egitimDuzeyi": "ortaogretim",
+    "puanTuru": "KPSSP94",
+    "minPuan": null,
+    "mulakatDurumu": "mulakatsiz",
+    "kontenjan": null,
+    "istihdamTipi": "Merkezi Atama (ÖSYM)",
+    "gerekliKodlar": [
+      "2001"
+    ],
+    "ozet": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması — KPSS ortaöğretim merkezi yerleştirme duyurusu (ÖSYM AİS).",
+    "ornekVeri": false
+  },
+  {
     "id": "kamuilan-hazine-ve-maliye-bakanl-10-stajyer-muhasebat-kon",
     "baslik": "HAZİNE VE MALİYE BAKANLIĞI 10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
     "kurum": "HAZİNE VE MALİYE BAKANLIĞI",

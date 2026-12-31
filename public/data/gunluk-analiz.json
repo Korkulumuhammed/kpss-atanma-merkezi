@@ -1,11 +1,11 @@
 {
   "tarih": "2026-12-31",
-  "saat": "05:41",
-  "toplamAktifIlan": 5,
-  "ortaogretimIlanSayisi": 2,
-  "mulakatsizSayisi": 1,
+  "saat": "14:07",
+  "toplamAktifIlan": 6,
+  "ortaogretimIlanSayisi": 3,
+  "mulakatsizSayisi": 2,
   "ehliyetliSayisi": 0,
-  "yeniIlanSayisi": 0,
+  "yeniIlanSayisi": 1,
   "oncelikliIller": [],
   "oncelikliIlIlanSayisi": 0,
   "enCokKontenjanliKurumlar": [
@@ -17,8 +17,8 @@
     }
   ],
   "bulgular": [
-    "Bugün 5 aktif kamu ilanı tarandı; bunların 2 tanesi ortaöğretim/karma düzeyinde.",
-    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 1.",
+    "Bugün 6 aktif kamu ilanı tarandı; bunların 3 tanesi ortaöğretim/karma düzeyinde.",
+    "Mülakatsız (doğrudan KPSS P94 puan sıralamalı) tespit edilen ilan sayısı: 2.",
     "B sınıfı ehliyet (6506) şartı tespit edilen ilan sayısı: 0 (Şubat 2027’de ehliyetiniz çıkınca değerlendirebilirsiniz).",
     "En yüksek kontenjanlı aktif ilan: İPEKYOLU KALKINMA AJANSI 2 SÖZLEŞMELİ PERSONEL ALACAK (2 kişi)."
   ]
