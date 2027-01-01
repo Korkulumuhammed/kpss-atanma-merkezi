@@ -96,7 +96,7 @@
     "basvuruUrl": "https://ais.osym.gov.tr",
     "ilanUrl": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
     "yayinTarihi": "2026-12-30",
-    "sonBasvuruTarihi": "2027-01-14",
+    "sonBasvuruTarihi": "2027-01-15",
     "sehirler": [
       "Türkiye Geneli"
     ],
@@ -150,49 +150,6 @@
         "5-BAŞVURUNUN GEÇERSİZ SAYILDIĞI DURUMLAR: Başvurular, bu ilanda belirtilen şartlar ve Hazine ve Maliye Bakanlığı Muhasebat Kontrolörlüğü Yönetmeliği hükümleri çerçevesinde incelenir.",
         "Başvuru şartlarını taşımadığı sonradan tespit edilen adayların sınav sonuçları geçersiz sayılır.",
         "6-YAZILI SINAVA ÇAĞRILMA VE SINAV GİRİŞ BELGESİ: Sınava başvuru şartlarını taşıyan ve başvurusu usulüne uygun olan adaylar, KPSSP48 puanı en yüksek adaydan başlanarak sıralanır."
-      ],
-      "analizTarihi": "2026-12-20"
-    },
-    "ornekVeri": false
-  },
-  {
-    "id": "kamuilan-n-kleer-d-zenleme-kurumu-7-veri-haz-rlama-ve-kon",
-    "baslik": "NÜKLEER DÜZENLEME KURUMU 7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
-    "kurum": "NÜKLEER DÜZENLEME KURUMU",
-    "kaynak": "kamuilan",
-    "kaynakAdi": "Kamu İlan (SBB)",
-    "basvuruUrl": "https://kariyerkapisi.gov.tr/isealim",
-    "ilanUrl": "http://www.ndk.gov.tr",
-    "yayinTarihi": "2026-12-21",
-    "sonBasvuruTarihi": "2026-12-31",
-    "sehirler": [
-      "Ankara"
-    ],
-    "egitimDuzeyi": "karma",
-    "puanTuru": "KPSS",
-    "minPuan": null,
-    "mulakatDurumu": "mulakatsiz",
-    "kontenjan": null,
-    "istihdamTipi": "Merkezi Atama (ÖSYM)",
-    "gerekliKodlar": [
-      "2001"
-    ],
-    "ozet": "Giriş sınavında başarılı sayılmak için adayların KPSS puanı ile giriş sınavı puanının aritmetik ortalamasının en az 70 (yetmiş) olması şarttır. Toplam 7 28 Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı sözlü sınav şeklinde 25 Ocak 2027 - 29 Ocak 2027 tarihleri arasında Nükleer Düzenleme Kurumu, Devlet Mahallesi 85.",
-    "detayAnaliz": {
-      "kadroDagilimi": [],
-      "basvuruSekli": "Online (e-Devlet / Kariyer Kapısı)",
-      "gerekliBelgeler": [
-        "Askerlik Durum Belgesi",
-        "Sürücü Belgesi (Ehliyet)",
-        "Biyometrik / Vesikalık Fotoğraf",
-        "Mesleki Sertifika / Bilgisayar Belgesi"
-      ],
-      "ozelSartlar": [
-        "Başvuru bitimini takiben başvuru şartlarını taşıyan adaylar başvurularını takiben her öğrenim dalı için belirlenen en yüksek puandan başlanmak üzere sıralamaya tabi tutulacaktır.",
-        "En yüksek puan alan adaydan başlanarak duyurulan kadro sayısının 4 (dört) katı kadar giriş sınavına girmeye hak kazanan adaylar, Kurumun internet sitesinden duyurulmak suretiyle giriş sınavına çağrılacaktır.",
-        "Son sıradaki aday ile aynı puana sahip adaylar da giriş sınavına çağrılacaktır.",
-        "3- GİRİŞ SINAVI KONULARI VE PUAN DEĞERLERİ Giriş sınavının konuları ve puan değerleri aşağıdadır: a) Mezuniyet alanına ilişkin bilgi düzeyinin puan değeri 30 (otuz)’dur.",
-        "Giriş sınavında verilen puanlar ayrı ayrı giriş sınavı değerlendirme formuna geçirilecek ve giriş sınavı değerlendirme formu dışında herhangi bir kayıt veya kayıt sistemi kullanılmayacaktır."
       ],
       "analizTarihi": "2026-12-20"
     },
